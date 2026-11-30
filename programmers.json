@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-29T19:02:16.508Z",
+ "generatedAt": "2026-11-30T23:56:44.975Z",
  "count": 29,
  "cats": [
   "Music",
@@ -273,10 +273,9 @@
     {
      "id": "122145",
      "t": "Unionism Drives Community",
-     "pithy": "Dr. Rhonda Hamilton co-wrote the HEART Act for uninhabitable housing",
      "d": 1790888400,
      "len": "0:59:05",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261001_170000unionismdrivescommunit.mp3",
+     "mp3": null,
      "prog": "Unionism Drives Community"
     },
     {
@@ -351,7 +350,7 @@
      "prog": "Unionism Drives Community"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "derrick-weston-brown",
@@ -515,6 +514,15 @@
    ],
    "eps": [
     {
+     "id": "122974",
+     "t": "Latin Flavor Classic Edition",
+     "d": 1795993200,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261129_180000latinflimbyers.mp3",
+     "prog": "Latin Flavor Classic Edition",
+     "listen": true
+    },
+    {
      "id": "122877",
      "t": "Latin Flavor Classic Edition",
      "d": 1795388401,
@@ -528,7 +536,7 @@
      "t": "Latin Flavor Classic Edition",
      "d": 1794783601,
      "len": "2:00:05",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261115_180001latinflimbyers.mp3",
+     "mp3": null,
      "prog": "Latin Flavor Classic Edition",
      "listen": true
     },
@@ -793,6 +801,15 @@
    ],
    "eps": [
     {
+     "id": "122979",
+     "t": "Morning Brew Jazz Notes Edition feat. Union City Radio",
+     "d": 1796032800,
+     "len": "3:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261130_050000amaltmon.mp3",
+     "prog": "Morning Brew Jazz Notes Edition feat. Union City Radio",
+     "listen": true
+    },
+    {
      "id": "122882",
      "t": "Morning Brew Jazz Notes Edition feat. Union City Radio",
      "d": 1795428000,
@@ -806,7 +823,7 @@
      "t": "Morning Brew Jazz Notes Edition feat. Union City Radio",
      "d": 1794823200,
      "len": "3:00:06",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261116_050000amaltmon.mp3",
+     "mp3": null,
      "prog": "Morning Brew Jazz Notes Edition feat. Union City Radio",
      "listen": true
     },
@@ -992,10 +1009,9 @@
     {
      "id": "122130",
      "t": "Konbit Lakay",
-     "pithy": "Haiti's foreign ministry paid Roger Stone $65,000 a month",
      "d": 1790809201,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_260930_190001konbitlsdayiti.mp3",
+     "mp3": null,
      "prog": "Konbit Lakay"
     },
     {
@@ -1071,7 +1087,7 @@
      "prog": "Konbit Lakay"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "tom-cole",
@@ -1339,10 +1355,9 @@
     {
      "id": "122141",
      "t": "The Labor Heritage Power Hour",
-     "pithy": "Clifford Thompson's wordless portrait of his mother sorting mail",
      "d": 1790874000,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261001_130000dcpolitebarras.mp3",
+     "mp3": null,
      "prog": "The Labor Heritage Power Hour"
     },
     {
@@ -1417,7 +1432,7 @@
      "prog": "The Labor Heritage Power Hour"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "craig-hall",
@@ -1798,10 +1813,9 @@
     {
      "id": "122146",
      "t": "#UMustLearn",
-     "pithy": "Lenora Gertrude Briggs built a Brooklyn Montessori for 40 years",
      "d": 1790892000,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261001_180000umustlearn.mp3",
+     "mp3": null,
      "prog": "#UMustLearn"
     },
     {
@@ -1841,7 +1855,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "daryl-howard",
@@ -1940,10 +1954,9 @@
     {
      "id": "122146",
      "t": "#UMustLearn",
-     "pithy": "Lenora Gertrude Briggs built a Brooklyn Montessori for 40 years",
      "d": 1790892000,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261001_180000umustlearn.mp3",
+     "mp3": null,
      "prog": "#UMustLearn"
     },
     {
@@ -1991,7 +2004,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "willard-jenkins",
@@ -2037,6 +2050,15 @@
    ],
    "eps": [
     {
+     "id": "122972",
+     "t": "Open Sky",
+     "d": 1795978800,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261129_140000opensky.mp3",
+     "prog": "Open Sky",
+     "listen": true
+    },
+    {
      "id": "122875",
      "t": "Open Sky",
      "d": 1795374000,
@@ -2050,7 +2072,7 @@
      "t": "Open Sky",
      "d": 1794769200,
      "len": "2:00:02",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261115_140000opensky.mp3",
+     "mp3": null,
      "prog": "Open Sky",
      "listen": true
     },
@@ -2172,6 +2194,15 @@
    ],
    "eps": [
     {
+     "id": "122987",
+     "t": "Jazz and Justice - African Deep Thought",
+     "d": 1796068800,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261130_150000jjdeepthought.mp3",
+     "prog": "Jazz and Justice - African Deep Thought",
+     "listen": true
+    },
+    {
      "id": "122890",
      "t": "Jazz and Justice - African Deep Thought",
      "d": 1795464000,
@@ -2185,7 +2216,7 @@
      "t": "Jazz and Justice - African Deep Thought",
      "d": 1794859200,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261116_150000jjdeepthought.mp3",
+     "mp3": null,
      "prog": "Jazz and Justice - African Deep Thought",
      "listen": true
     },
@@ -3281,10 +3312,9 @@
     {
      "id": "122146",
      "t": "#UMustLearn",
-     "pithy": "Lenora Gertrude Briggs built a Brooklyn Montessori for 40 years",
      "d": 1790892000,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261001_180000umustlearn.mp3",
+     "mp3": null,
      "prog": "#UMustLearn"
     },
     {
@@ -3315,7 +3345,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "candy-shannon",
@@ -3943,10 +3973,9 @@
     {
      "id": "122146",
      "t": "#UMustLearn",
-     "pithy": "Lenora Gertrude Briggs built a Brooklyn Montessori for 40 years",
      "d": 1790892000,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261001_180000umustlearn.mp3",
+     "mp3": null,
      "prog": "#UMustLearn"
     },
     {
@@ -3977,7 +4006,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "craig-williams",
