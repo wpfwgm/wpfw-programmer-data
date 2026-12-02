@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-30T23:56:44.975Z",
+ "generatedAt": "2026-12-02T08:33:09.626Z",
  "count": 29,
  "cats": [
   "Music",
@@ -384,6 +384,15 @@
    ],
    "eps": [
     {
+     "id": "123007",
+     "t": "Soul Conversations",
+     "d": 1796173200,
+     "len": "2:00:05",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261201_200000soulconv.mp3",
+     "prog": "Soul Conversations",
+     "listen": true
+    },
+    {
      "id": "122910",
      "t": "Soul Conversations",
      "d": 1795568400,
@@ -397,7 +406,7 @@
      "t": "Soul Conversations",
      "d": 1794963601,
      "len": "2:00:02",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261117_200001soulconv.mp3",
+     "mp3": null,
      "prog": "Soul Conversations",
      "listen": true
     },
@@ -1475,6 +1484,23 @@
    ],
    "eps": [
     {
+     "id": "122997",
+     "t": "Voices With Vision",
+     "d": 1796133600,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261201_090000voiceswdiocoop.mp3",
+     "prog": "Voices With Vision"
+    },
+    {
+     "id": "122991",
+     "t": "Brother Ah’s Collectors: Next Generation in Sound",
+     "d": 1796086800,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261130_200000brotherahrsquocollectnextgeneratins.mp3",
+     "prog": "Brother Ah’s Collectors: Next Generation in Sound",
+     "listen": true
+    },
+    {
      "id": "122900",
      "t": "Voices With Vision",
      "d": 1795528800,
@@ -1504,7 +1530,7 @@
      "t": "Brother Ah’s Collectors: Next Generation in Sound",
      "d": 1794877200,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261116_200000brotherahrsquocollectnextgeneratins.mp3",
+     "mp3": null,
      "prog": "Brother Ah’s Collectors: Next Generation in Sound",
      "listen": true
     },
@@ -1720,7 +1746,7 @@
      "prog": "Voices With Vision"
     }
    ],
-   "audio": 10
+   "audio": 11
   },
   {
    "slug": "daman-harris",
@@ -2771,6 +2797,15 @@
    ],
    "eps": [
     {
+     "id": "122995",
+     "t": "Morning Brew Yardbird Sweets Edition feat. Union City Radio",
+     "d": 1796119200,
+     "len": "2:57:53",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261201_050000amalttue.mp3",
+     "prog": "Morning Brew Yardbird Sweets Edition feat. Union City Radio",
+     "listen": true
+    },
+    {
      "id": "122898",
      "t": "Morning Brew Yardbird Sweets Edition feat. Union City Radio",
      "d": 1795514400,
@@ -2784,7 +2819,7 @@
      "t": "Morning Brew Yardbird Sweets Edition feat. Union City Radio",
      "d": 1794909600,
      "len": "3:00:06",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261117_050000amalttue.mp3",
+     "mp3": null,
      "prog": "Morning Brew Yardbird Sweets Edition feat. Union City Radio",
      "listen": true
     },
@@ -2910,6 +2945,14 @@
     2
    ],
    "eps": [
+    {
+     "id": "122999",
+     "t": "Community Watch & Comment - Tuesday",
+     "d": 1796140800,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261201_110000comcomb.mp3",
+     "prog": "Community Watch & Comment - Tuesday"
+    },
     {
      "id": "122902",
      "t": "Community Watch & Comment - Tuesday",
@@ -3072,7 +3115,7 @@
      "prog": "Community Watch & Comment - Tuesday"
     }
    ],
-   "audio": 8
+   "audio": 9
   },
   {
    "slug": "dj-lance-reynolds",
@@ -3780,6 +3823,15 @@
    ],
    "eps": [
     {
+     "id": "122992",
+     "t": "Black Star Radio",
+     "d": 1796094000,
+     "len": "2:00:00",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261130_220000blackstarradio.mp3",
+     "prog": "Black Star Radio",
+     "listen": true
+    },
+    {
      "id": "122895",
      "t": "Black Star Radio",
      "d": 1795489201,
@@ -3793,7 +3845,7 @@
      "t": "Black Star Radio",
      "d": 1794884400,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261116_220000blackstarradio.mp3",
+     "mp3": null,
      "prog": "Black Star Radio",
      "listen": true
     },
