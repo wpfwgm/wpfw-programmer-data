@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-02T08:33:09.626Z",
+ "generatedAt": "2026-12-03T13:09:49.206Z",
  "count": 29,
  "cats": [
   "Music",
@@ -960,6 +960,14 @@
    ],
    "eps": [
     {
+     "id": "123022",
+     "t": "Konbit Lakay",
+     "d": 1796256000,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261202_190000konbitlsdayiti.mp3",
+     "prog": "Konbit Lakay"
+    },
+    {
      "id": "122925",
      "t": "Konbit Lakay",
      "d": 1795651200,
@@ -1096,7 +1104,7 @@
      "prog": "Konbit Lakay"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "tom-cole",
@@ -3577,6 +3585,15 @@
    ],
    "eps": [
     {
+     "id": "123010",
+     "t": "Into The Dawn - Nate D. Skate",
+     "d": 1796194800,
+     "len": "2:59:56",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261202_020000ovjazzcc.mp3",
+     "prog": "Into The Dawn - Nate D. Skate",
+     "listen": true
+    },
+    {
      "id": "122913",
      "t": "Into The Dawn - Nate D. Skate",
      "d": 1795590001,
@@ -3590,7 +3607,7 @@
      "t": "Into The Dawn - Nate D. Skate",
      "d": 1794985200,
      "len": "1:19:52",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261118_020000ovjazzcc.mp3",
+     "mp3": null,
      "prog": "Into The Dawn - Nate D. Skate",
      "listen": true
     },
@@ -3711,6 +3728,15 @@
    ],
    "eps": [
     {
+     "id": "123019",
+     "t": "Jazz and Justice - Sophie's Parlor",
+     "d": 1796241600,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261202_150000jjsophie.mp3",
+     "prog": "Jazz and Justice - Sophie's Parlor",
+     "listen": true
+    },
+    {
      "id": "122922",
      "t": "Jazz and Justice - Sophie's Parlor",
      "d": 1795636800,
@@ -3724,7 +3750,7 @@
      "t": "Jazz and Justice - Sophie's Parlor",
      "d": 1795032000,
      "len": "2:00:05",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261118_150000jjsophie.mp3",
+     "mp3": null,
      "prog": "Jazz and Justice - Sophie's Parlor",
      "listen": true
     },
