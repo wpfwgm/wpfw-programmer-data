@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-03T13:09:49.206Z",
+ "generatedAt": "2026-12-04T19:38:20.848Z",
  "count": 29,
  "cats": [
   "Music",
@@ -215,6 +215,14 @@
    ],
    "eps": [
     {
+     "id": "123036",
+     "t": "Unionism Drives Community",
+     "d": 1796335200,
+     "len": "1:00:02",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261203_170000unionismdrivescommunit.mp3",
+     "prog": "Unionism Drives Community"
+    },
+    {
      "id": "122840",
      "t": "Unionism Drives Community",
      "d": 1795125600,
@@ -350,7 +358,7 @@
      "prog": "Unionism Drives Community"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "derrick-weston-brown",
@@ -1314,6 +1322,14 @@
    ],
    "eps": [
     {
+     "id": "123033",
+     "t": "The Labor Heritage Power Hour",
+     "d": 1796320800,
+     "len": "1:00:06",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261203_130000dcpolitebarras.mp3",
+     "prog": "The Labor Heritage Power Hour"
+    },
+    {
      "id": "122837",
      "t": "The Labor Heritage Power Hour",
      "d": 1795111200,
@@ -1449,7 +1465,7 @@
      "prog": "The Labor Heritage Power Hour"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "craig-hall",
@@ -1789,6 +1805,14 @@
    ],
    "eps": [
     {
+     "id": "123037",
+     "t": "#UMustLearn",
+     "d": 1796338800,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261203_180000umustlearn.mp3",
+     "prog": "#UMustLearn"
+    },
+    {
      "id": "122841",
      "t": "#UMustLearn",
      "d": 1795129201,
@@ -1889,7 +1913,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "daryl-howard",
@@ -1929,6 +1953,14 @@
     4
    ],
    "eps": [
+    {
+     "id": "123037",
+     "t": "#UMustLearn",
+     "d": 1796338800,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261203_180000umustlearn.mp3",
+     "prog": "#UMustLearn"
+    },
     {
      "id": "122841",
      "t": "#UMustLearn",
@@ -2038,7 +2070,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "willard-jenkins",
@@ -2367,6 +2399,15 @@
    ],
    "eps": [
     {
+     "id": "123025",
+     "t": "Jam Session - Life Music",
+     "d": 1796274000,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261203_000000jamsesslifemusi.mp3",
+     "prog": "Jam Session - Life Music",
+     "listen": true
+    },
+    {
      "id": "122928",
      "t": "Jam Session - Life Music",
      "d": 1795669201,
@@ -2380,7 +2421,7 @@
      "t": "Jam Session - Life Music",
      "d": 1795064400,
      "len": "2:00:00",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261119_000000jamsesslifemusi.mp3",
+     "mp3": null,
      "prog": "Jam Session - Life Music",
      "listen": true
     },
@@ -2661,6 +2702,15 @@
    ],
    "eps": [
     {
+     "id": "123032",
+     "t": "Don't Forget The Blues-Scooter Magruder",
+     "d": 1796317200,
+     "len": "0:59:55",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261203_120000dontforgebluesthurs.mp3",
+     "prog": "Don't Forget The Blues-Scooter Magruder",
+     "listen": true
+    },
+    {
      "id": "122935",
      "t": "Don't Forget The Blues-Scooter Magruder",
      "d": 1795712401,
@@ -2674,7 +2724,7 @@
      "t": "Don't Forget The Blues-Scooter Magruder",
      "d": 1795107600,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261119_120000dontforgebluesthurs.mp3",
+     "mp3": null,
      "prog": "Don't Forget The Blues-Scooter Magruder",
      "listen": true
     },
@@ -3305,6 +3355,14 @@
    ],
    "eps": [
     {
+     "id": "123037",
+     "t": "#UMustLearn",
+     "d": 1796338800,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261203_180000umustlearn.mp3",
+     "prog": "#UMustLearn"
+    },
+    {
      "id": "122841",
      "t": "#UMustLearn",
      "d": 1795129201,
@@ -3396,7 +3454,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "candy-shannon",
@@ -3433,6 +3491,15 @@
    ],
    "eps": [
     {
+     "id": "123042",
+     "t": "Morning Brew Jazz Edition feat. Union City Radio",
+     "d": 1796378400,
+     "len": "3:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261204_050000amaltfri.mp3",
+     "prog": "Morning Brew Jazz Edition feat. Union City Radio",
+     "listen": true
+    },
+    {
      "id": "122943",
      "t": "Morning Brew Jazz Edition feat. Union City Radio",
      "d": 1795773600,
@@ -3446,7 +3513,7 @@
      "t": "Morning Brew Jazz Edition feat. Union City Radio",
      "d": 1795168800,
      "len": "3:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261120_050000amaltfri.mp3",
+     "mp3": null,
      "prog": "Morning Brew Jazz Edition feat. Union City Radio",
      "listen": true
     },
@@ -3993,6 +4060,14 @@
    ],
    "eps": [
     {
+     "id": "123037",
+     "t": "#UMustLearn",
+     "d": 1796338800,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261203_180000umustlearn.mp3",
+     "prog": "#UMustLearn"
+    },
+    {
      "id": "122841",
      "t": "#UMustLearn",
      "d": 1795129201,
@@ -4084,7 +4159,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "craig-williams",
@@ -4118,6 +4193,15 @@
    ],
    "eps": [
     {
+     "id": "123027",
+     "t": "Morning Brew Classic Jazz Edition feat. Union City Radio",
+     "d": 1796292000,
+     "len": "3:00:06",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261203_050000amalt.mp3",
+     "prog": "Morning Brew Classic Jazz Edition feat. Union City Radio",
+     "listen": true
+    },
+    {
      "id": "122930",
      "t": "Morning Brew Classic Jazz Edition feat. Union City Radio",
      "d": 1795687200,
@@ -4131,7 +4215,7 @@
      "t": "Morning Brew Classic Jazz Edition feat. Union City Radio",
      "d": 1795082400,
      "len": "3:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261119_050000amalt.mp3",
+     "mp3": null,
      "prog": "Morning Brew Classic Jazz Edition feat. Union City Radio",
      "listen": true
     },
