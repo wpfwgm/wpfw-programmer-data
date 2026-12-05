@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-04T19:38:20.848Z",
+ "generatedAt": "2026-12-05T19:08:03.303Z",
  "count": 29,
  "cats": [
   "Music",
@@ -689,7 +689,7 @@
      "t": "Southern Soul Party",
      "d": 1795280400,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261121_120000southesoulparty.mp3",
+     "mp3": null,
      "prog": "Southern Soul Party",
      "listen": true
     },
@@ -786,7 +786,7 @@
      "listen": true
     }
    ],
-   "audio": 2
+   "audio": 1
   },
   {
    "slug": "ellen-williams-carter",
@@ -1648,7 +1648,7 @@
      "t": "Voices With Vision",
      "d": 1791291600,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261006_090000voiceswdiocoop.mp3",
+     "mp3": null,
      "prog": "Voices With Vision"
     },
     {
@@ -1770,7 +1770,7 @@
      "prog": "Voices With Vision"
     }
    ],
-   "audio": 11
+   "audio": 10
   },
   {
    "slug": "daman-harris",
@@ -3072,7 +3072,7 @@
      "t": "Community Watch & Comment - Tuesday",
      "d": 1791298801,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261006_110001comcomb.mp3",
+     "mp3": null,
      "prog": "Community Watch & Comment - Tuesday"
     },
     {
@@ -3173,7 +3173,7 @@
      "prog": "Community Watch & Comment - Tuesday"
     }
    ],
-   "audio": 9
+   "audio": 8
   },
   {
    "slug": "dj-lance-reynolds",
@@ -3212,6 +3212,15 @@
    ],
    "eps": [
     {
+     "id": "123059",
+     "t": "House Of Soul",
+     "d": 1796482800,
+     "len": "2:00:06",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261205_100000soulhouse.mp3",
+     "prog": "House Of Soul",
+     "listen": true
+    },
+    {
      "id": "122960",
      "t": "House Of Soul",
      "d": 1795878001,
@@ -3225,7 +3234,7 @@
      "t": "House Of Soul",
      "d": 1795273200,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261121_100000soulhouse.mp3",
+     "mp3": null,
      "prog": "House Of Soul",
      "listen": true
     },
