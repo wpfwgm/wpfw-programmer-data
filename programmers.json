@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-05T19:08:03.303Z",
+ "generatedAt": "2026-12-06T19:05:18.151Z",
  "count": 29,
  "cats": [
   "Music",
@@ -71,6 +71,15 @@
    ],
    "eps": [
     {
+     "id": "123062",
+     "t": "Kulcha Shak",
+     "d": 1796504400,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261205_160000kulcha.mp3",
+     "prog": "Kulcha Shak",
+     "listen": true
+    },
+    {
      "id": "122963",
      "t": "Kulcha Shak",
      "d": 1795899601,
@@ -84,7 +93,7 @@
      "t": "Kulcha Shak",
      "d": 1795294801,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261121_160001kulcha.mp3",
+     "mp3": null,
      "prog": "Kulcha Shak",
      "listen": true
     },
@@ -676,6 +685,15 @@
    ],
    "eps": [
     {
+     "id": "123060",
+     "t": "Southern Soul Party",
+     "d": 1796490000,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261205_120000southesoulparty.mp3",
+     "prog": "Southern Soul Party",
+     "listen": true
+    },
+    {
      "id": "122961",
      "t": "Southern Soul Party",
      "d": 1795885200,
@@ -786,7 +804,7 @@
      "listen": true
     }
    ],
-   "audio": 1
+   "audio": 2
   },
   {
    "slug": "ellen-williams-carter",
@@ -1151,6 +1169,15 @@
    ],
    "eps": [
     {
+     "id": "123069",
+     "t": "G-Strings",
+     "d": 1796565600,
+     "len": "3:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261206_090000gstringomecole.mp3",
+     "prog": "G-Strings",
+     "listen": true
+    },
+    {
      "id": "122970",
      "t": "G-Strings",
      "d": 1795960800,
@@ -1164,7 +1191,7 @@
      "t": "G-Strings",
      "d": 1795356000,
      "len": "3:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261122_090000gstringomecole.mp3",
+     "mp3": null,
      "prog": "G-Strings",
      "listen": true
     },
@@ -2558,6 +2585,15 @@
    ],
    "eps": [
     {
+     "id": "123064",
+     "t": "Decipher",
+     "d": 1796522400,
+     "len": "3:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261205_210000deciphersat.mp3",
+     "prog": "Decipher",
+     "listen": true
+    },
+    {
      "id": "122965",
      "t": "Decipher",
      "d": 1795917600,
@@ -2571,7 +2607,7 @@
      "t": "Decipher",
      "d": 1795312800,
      "len": "3:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261121_210000deciphersat.mp3",
+     "mp3": null,
      "prog": "Decipher",
      "listen": true
     },
@@ -4359,6 +4395,15 @@
    ],
    "eps": [
     {
+     "id": "123062",
+     "t": "Kulcha Shak",
+     "d": 1796504400,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261205_160000kulcha.mp3",
+     "prog": "Kulcha Shak",
+     "listen": true
+    },
+    {
      "id": "122963",
      "t": "Kulcha Shak",
      "d": 1795899601,
@@ -4372,7 +4417,7 @@
      "t": "Kulcha Shak",
      "d": 1795294801,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261121_160001kulcha.mp3",
+     "mp3": null,
      "prog": "Kulcha Shak",
      "listen": true
     },
