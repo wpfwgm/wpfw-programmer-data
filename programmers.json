@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-08T00:22:22.043Z",
+ "generatedAt": "2026-12-08T22:14:44.531Z",
  "count": 29,
  "cats": [
   "Music",
@@ -1553,6 +1553,23 @@
    ],
    "eps": [
     {
+     "id": "123096",
+     "t": "Voices With Vision",
+     "d": 1796738400,
+     "len": "1:00:06",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261208_090000voiceswdiocoop.mp3",
+     "prog": "Voices With Vision"
+    },
+    {
+     "id": "123090",
+     "t": "Brother Ah’s Collectors: Next Generation in Sound",
+     "d": 1796691600,
+     "len": "1:59:55",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261207_200000brotherahrsquocollectnextgeneratins.mp3",
+     "prog": "Brother Ah’s Collectors: Next Generation in Sound",
+     "listen": true
+    },
+    {
      "id": "122997",
      "t": "Voices With Vision",
      "d": 1796133600,
@@ -1582,7 +1599,7 @@
      "t": "Brother Ah’s Collectors: Next Generation in Sound",
      "d": 1795482000,
      "len": "2:00:04",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261123_200000brotherahrsquocollectnextgeneratins.mp3",
+     "mp3": null,
      "prog": "Brother Ah’s Collectors: Next Generation in Sound",
      "listen": true
     },
@@ -1815,7 +1832,7 @@
      "prog": "Voices With Vision"
     }
    ],
-   "audio": 10
+   "audio": 11
   },
   {
    "slug": "daman-harris",
@@ -2927,6 +2944,15 @@
    ],
    "eps": [
     {
+     "id": "123094",
+     "t": "Morning Brew Yardbird Sweets Edition feat. Union City Radio",
+     "d": 1796724001,
+     "len": "3:00:05",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261208_050001amalttue.mp3",
+     "prog": "Morning Brew Yardbird Sweets Edition feat. Union City Radio",
+     "listen": true
+    },
+    {
      "id": "122995",
      "t": "Morning Brew Yardbird Sweets Edition feat. Union City Radio",
      "d": 1796119200,
@@ -2940,7 +2966,7 @@
      "t": "Morning Brew Yardbird Sweets Edition feat. Union City Radio",
      "d": 1795514400,
      "len": "3:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261124_050000amalttue.mp3",
+     "mp3": null,
      "prog": "Morning Brew Yardbird Sweets Edition feat. Union City Radio",
      "listen": true
     },
@@ -3075,6 +3101,14 @@
     2
    ],
    "eps": [
+    {
+     "id": "123098",
+     "t": "Community Watch & Comment - Tuesday",
+     "d": 1796745600,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261208_110000comcomb.mp3",
+     "prog": "Community Watch & Comment - Tuesday"
+    },
     {
      "id": "122999",
      "t": "Community Watch & Comment - Tuesday",
@@ -3245,7 +3279,7 @@
      "prog": "Community Watch & Comment - Tuesday"
     }
    ],
-   "audio": 8
+   "audio": 9
   },
   {
    "slug": "dj-lance-reynolds",
@@ -3997,6 +4031,15 @@
    ],
    "eps": [
     {
+     "id": "123091",
+     "t": "Black Star Radio",
+     "d": 1796698801,
+     "len": "2:00:02",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261207_220001blackstarradio.mp3",
+     "prog": "Black Star Radio",
+     "listen": true
+    },
+    {
      "id": "122992",
      "t": "Black Star Radio",
      "d": 1796094000,
@@ -4010,7 +4053,7 @@
      "t": "Black Star Radio",
      "d": 1795489201,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261123_220001blackstarradio.mp3",
+     "mp3": null,
      "prog": "Black Star Radio",
      "listen": true
     },
