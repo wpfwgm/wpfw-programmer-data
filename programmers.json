@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-06T19:05:18.151Z",
+ "generatedAt": "2026-12-08T00:22:22.043Z",
  "count": 29,
  "cats": [
   "Music",
@@ -284,7 +284,7 @@
      "t": "Unionism Drives Community",
      "d": 1791493200,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261008_170000unionismdrivescommunit.mp3",
+     "mp3": null,
      "prog": "Unionism Drives Community"
     },
     {
@@ -367,7 +367,7 @@
      "prog": "Unionism Drives Community"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "derrick-weston-brown",
@@ -540,6 +540,15 @@
    ],
    "eps": [
     {
+     "id": "123073",
+     "t": "Latin Flavor Classic Edition",
+     "d": 1796598000,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261206_180000latinflimbyers.mp3",
+     "prog": "Latin Flavor Classic Edition",
+     "listen": true
+    },
+    {
      "id": "122974",
      "t": "Latin Flavor Classic Edition",
      "d": 1795993200,
@@ -553,7 +562,7 @@
      "t": "Latin Flavor Classic Edition",
      "d": 1795388401,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261122_180001latinflimbyers.mp3",
+     "mp3": null,
      "prog": "Latin Flavor Classic Edition",
      "listen": true
     },
@@ -836,6 +845,15 @@
    ],
    "eps": [
     {
+     "id": "123078",
+     "t": "Morning Brew Jazz Notes Edition feat. Union City Radio",
+     "d": 1796637600,
+     "len": "3:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261207_050000amaltmon.mp3",
+     "prog": "Morning Brew Jazz Notes Edition feat. Union City Radio",
+     "listen": true
+    },
+    {
      "id": "122979",
      "t": "Morning Brew Jazz Notes Edition feat. Union City Radio",
      "d": 1796032800,
@@ -849,7 +867,7 @@
      "t": "Morning Brew Jazz Notes Edition feat. Union City Radio",
      "d": 1795428000,
      "len": "3:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261123_050000amaltmon.mp3",
+     "mp3": null,
      "prog": "Morning Brew Jazz Notes Edition feat. Union City Radio",
      "listen": true
     },
@@ -1409,7 +1427,7 @@
      "t": "The Labor Heritage Power Hour",
      "d": 1791478800,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261008_130000dcpolitebarras.mp3",
+     "mp3": null,
      "prog": "The Labor Heritage Power Hour"
     },
     {
@@ -1492,7 +1510,7 @@
      "prog": "The Labor Heritage Power Hour"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "craig-hall",
@@ -1892,7 +1910,7 @@
      "t": "#UMustLearn",
      "d": 1791496801,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261008_180001umustlearn.mp3",
+     "mp3": null,
      "prog": "#UMustLearn"
     },
     {
@@ -1940,7 +1958,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "daryl-howard",
@@ -2041,7 +2059,7 @@
      "t": "#UMustLearn",
      "d": 1791496801,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261008_180001umustlearn.mp3",
+     "mp3": null,
      "prog": "#UMustLearn"
     },
     {
@@ -2097,7 +2115,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "willard-jenkins",
@@ -2143,6 +2161,15 @@
    ],
    "eps": [
     {
+     "id": "123071",
+     "t": "Open Sky",
+     "d": 1796583600,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261206_140000opensky.mp3",
+     "prog": "Open Sky",
+     "listen": true
+    },
+    {
      "id": "122972",
      "t": "Open Sky",
      "d": 1795978800,
@@ -2156,7 +2183,7 @@
      "t": "Open Sky",
      "d": 1795374000,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261122_140000opensky.mp3",
+     "mp3": null,
      "prog": "Open Sky",
      "listen": true
     },
@@ -2287,6 +2314,15 @@
    ],
    "eps": [
     {
+     "id": "123086",
+     "t": "Jazz and Justice - African Deep Thought",
+     "d": 1796673600,
+     "len": "1:55:34",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261207_150000jjdeepthought.mp3",
+     "prog": "Jazz and Justice - African Deep Thought",
+     "listen": true
+    },
+    {
      "id": "122987",
      "t": "Jazz and Justice - African Deep Thought",
      "d": 1796068800,
@@ -2300,7 +2336,7 @@
      "t": "Jazz and Justice - African Deep Thought",
      "d": 1795464000,
      "len": "1:59:59",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261123_150000jjdeepthought.mp3",
+     "mp3": null,
      "prog": "Jazz and Justice - African Deep Thought",
      "listen": true
     },
@@ -3460,7 +3496,7 @@
      "t": "#UMustLearn",
      "d": 1791496801,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261008_180001umustlearn.mp3",
+     "mp3": null,
      "prog": "#UMustLearn"
     },
     {
@@ -3499,7 +3535,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "candy-shannon",
@@ -4165,7 +4201,7 @@
      "t": "#UMustLearn",
      "d": 1791496801,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261008_180001umustlearn.mp3",
+     "mp3": null,
      "prog": "#UMustLearn"
     },
     {
@@ -4204,7 +4240,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "craig-williams",
