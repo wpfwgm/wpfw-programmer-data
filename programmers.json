@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-10T01:20:54.669Z",
+ "generatedAt": "2026-12-11T04:13:09.735Z",
  "count": 29,
  "cats": [
   "Music",
@@ -224,6 +224,14 @@
    ],
    "eps": [
     {
+     "id": "123135",
+     "t": "Unionism Drives Community",
+     "d": 1796940000,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261210_170000unionismdrivescommunit.mp3",
+     "prog": "Unionism Drives Community"
+    },
+    {
      "id": "123036",
      "t": "Unionism Drives Community",
      "d": 1796335200,
@@ -367,7 +375,7 @@
      "prog": "Unionism Drives Community"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "derrick-weston-brown",
@@ -1013,6 +1021,14 @@
    ],
    "eps": [
     {
+     "id": "123121",
+     "t": "Konbit Lakay",
+     "d": 1796860801,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261209_190001konbitlsdayiti.mp3",
+     "prog": "Konbit Lakay"
+    },
+    {
      "id": "123022",
      "t": "Konbit Lakay",
      "d": 1796256000,
@@ -1157,7 +1173,7 @@
      "prog": "Konbit Lakay"
     }
    ],
-   "audio": 8
+   "audio": 9
   },
   {
    "slug": "tom-cole",
@@ -1376,6 +1392,14 @@
    ],
    "eps": [
     {
+     "id": "123132",
+     "t": "The Labor Heritage Power Hour",
+     "d": 1796925600,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261210_130000dcpolitebarras.mp3",
+     "prog": "The Labor Heritage Power Hour"
+    },
+    {
      "id": "123033",
      "t": "The Labor Heritage Power Hour",
      "d": 1796320800,
@@ -1519,7 +1543,7 @@
      "prog": "The Labor Heritage Power Hour"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "craig-hall",
@@ -1876,6 +1900,14 @@
    ],
    "eps": [
     {
+     "id": "123136",
+     "t": "#UMustLearn",
+     "d": 1796943601,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261210_180001umustlearn.mp3",
+     "prog": "#UMustLearn"
+    },
+    {
      "id": "123037",
      "t": "#UMustLearn",
      "d": 1796338800,
@@ -1984,7 +2016,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "daryl-howard",
@@ -2024,6 +2056,14 @@
     4
    ],
    "eps": [
+    {
+     "id": "123136",
+     "t": "#UMustLearn",
+     "d": 1796943601,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261210_180001umustlearn.mp3",
+     "prog": "#UMustLearn"
+    },
     {
      "id": "123037",
      "t": "#UMustLearn",
@@ -2141,7 +2181,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "willard-jenkins",
@@ -2488,6 +2528,15 @@
    ],
    "eps": [
     {
+     "id": "123124",
+     "t": "Jam Session - Life Music",
+     "d": 1796878800,
+     "len": "2:00:06",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261210_000000jamsesslifemusi.mp3",
+     "prog": "Jam Session - Life Music",
+     "listen": true
+    },
+    {
      "id": "123025",
      "t": "Jam Session - Life Music",
      "d": 1796274000,
@@ -2501,7 +2550,7 @@
      "t": "Jam Session - Life Music",
      "d": 1795669201,
      "len": "2:00:02",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261126_000001jamsesslifemusi.mp3",
+     "mp3": null,
      "prog": "Jam Session - Life Music",
      "listen": true
     },
@@ -2800,6 +2849,15 @@
    ],
    "eps": [
     {
+     "id": "123131",
+     "t": "Don't Forget The Blues-Scooter Magruder",
+     "d": 1796922000,
+     "len": "0:59:56",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261210_120000dontforgebluesthurs.mp3",
+     "prog": "Don't Forget The Blues-Scooter Magruder",
+     "listen": true
+    },
+    {
      "id": "123032",
      "t": "Don't Forget The Blues-Scooter Magruder",
      "d": 1796317200,
@@ -2813,7 +2871,7 @@
      "t": "Don't Forget The Blues-Scooter Magruder",
      "d": 1795712401,
      "len": "1:00:05",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261126_120001dontforgebluesthurs.mp3",
+     "mp3": null,
      "prog": "Don't Forget The Blues-Scooter Magruder",
      "listen": true
     },
@@ -3479,6 +3537,14 @@
    ],
    "eps": [
     {
+     "id": "123136",
+     "t": "#UMustLearn",
+     "d": 1796943601,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261210_180001umustlearn.mp3",
+     "prog": "#UMustLearn"
+    },
+    {
      "id": "123037",
      "t": "#UMustLearn",
      "d": 1796338800,
@@ -3578,7 +3644,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "candy-shannon",
@@ -3928,6 +3994,15 @@
    ],
    "eps": [
     {
+     "id": "123118",
+     "t": "Jazz and Justice - Sophie's Parlor",
+     "d": 1796846400,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261209_150000jjsophie.mp3",
+     "prog": "Jazz and Justice - Sophie's Parlor",
+     "listen": true
+    },
+    {
      "id": "123019",
      "t": "Jazz and Justice - Sophie's Parlor",
      "d": 1796241600,
@@ -3941,7 +4016,7 @@
      "t": "Jazz and Justice - Sophie's Parlor",
      "d": 1795636800,
      "len": "2:00:04",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261125_150000jjsophie.mp3",
+     "mp3": null,
      "prog": "Jazz and Justice - Sophie's Parlor",
      "listen": true
     },
@@ -4202,6 +4277,14 @@
    ],
    "eps": [
     {
+     "id": "123136",
+     "t": "#UMustLearn",
+     "d": 1796943601,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261210_180001umustlearn.mp3",
+     "prog": "#UMustLearn"
+    },
+    {
      "id": "123037",
      "t": "#UMustLearn",
      "d": 1796338800,
@@ -4301,7 +4384,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "craig-williams",
@@ -4335,6 +4418,15 @@
    ],
    "eps": [
     {
+     "id": "123126",
+     "t": "Morning Brew Classic Jazz Edition feat. Union City Radio",
+     "d": 1796896800,
+     "len": "3:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261210_050000amalt.mp3",
+     "prog": "Morning Brew Classic Jazz Edition feat. Union City Radio",
+     "listen": true
+    },
+    {
      "id": "123027",
      "t": "Morning Brew Classic Jazz Edition feat. Union City Radio",
      "d": 1796292000,
@@ -4348,7 +4440,7 @@
      "t": "Morning Brew Classic Jazz Edition feat. Union City Radio",
      "d": 1795687200,
      "len": "3:00:05",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261126_050000amalt.mp3",
+     "mp3": null,
      "prog": "Morning Brew Classic Jazz Edition feat. Union City Radio",
      "listen": true
     },
