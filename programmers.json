@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-12T03:59:04.691Z",
+ "generatedAt": "2026-12-13T02:36:43.497Z",
  "count": 29,
  "cats": [
   "Music",
@@ -71,6 +71,15 @@
    ],
    "eps": [
     {
+     "id": "123161",
+     "t": "Kulcha Shak",
+     "d": 1797109200,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261212_160000kulcha.mp3",
+     "prog": "Kulcha Shak",
+     "listen": true
+    },
+    {
      "id": "123062",
      "t": "Kulcha Shak",
      "d": 1796504400,
@@ -84,7 +93,7 @@
      "t": "Kulcha Shak",
      "d": 1795899601,
      "len": "2:00:02",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261128_160001kulcha.mp3",
+     "mp3": null,
      "prog": "Kulcha Shak",
      "listen": true
     },
@@ -711,6 +720,15 @@
    ],
    "eps": [
     {
+     "id": "123159",
+     "t": "Southern Soul Party",
+     "d": 1797094800,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261212_120000southesoulparty.mp3",
+     "prog": "Southern Soul Party",
+     "listen": true
+    },
+    {
      "id": "123060",
      "t": "Southern Soul Party",
      "d": 1796490000,
@@ -724,7 +742,7 @@
      "t": "Southern Soul Party",
      "d": 1795885200,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261128_120000southesoulparty.mp3",
+     "mp3": null,
      "prog": "Southern Soul Party",
      "listen": true
     },
@@ -1726,7 +1744,7 @@
      "t": "Voices With Vision",
      "d": 1791896400,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261013_090000voiceswdiocoop.mp3",
+     "mp3": null,
      "prog": "Voices With Vision"
     },
     {
@@ -1865,7 +1883,7 @@
      "prog": "Voices With Vision"
     }
    ],
-   "audio": 11
+   "audio": 10
   },
   {
    "slug": "daman-harris",
@@ -2709,7 +2727,7 @@
      "t": "Decipher",
      "d": 1795917600,
      "len": "3:00:02",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261128_210000deciphersat.mp3",
+     "mp3": null,
      "prog": "Decipher",
      "listen": true
     },
@@ -2815,7 +2833,7 @@
      "listen": true
     }
    ],
-   "audio": 2
+   "audio": 1
   },
   {
    "slug": "warren-scooter-magruder",
@@ -3237,7 +3255,7 @@
      "t": "Community Watch & Comment - Tuesday",
      "d": 1791903600,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261013_110000comcomb.mp3",
+     "mp3": null,
      "prog": "Community Watch & Comment - Tuesday"
     },
     {
@@ -3346,7 +3364,7 @@
      "prog": "Community Watch & Comment - Tuesday"
     }
    ],
-   "audio": 9
+   "audio": 8
   },
   {
    "slug": "dj-lance-reynolds",
@@ -3385,6 +3403,15 @@
    ],
    "eps": [
     {
+     "id": "123158",
+     "t": "House Of Soul",
+     "d": 1797087601,
+     "len": "2:00:02",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261212_100001soulhouse.mp3",
+     "prog": "House Of Soul",
+     "listen": true
+    },
+    {
      "id": "123059",
      "t": "House Of Soul",
      "d": 1796482800,
@@ -3398,7 +3425,7 @@
      "t": "House Of Soul",
      "d": 1795878001,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261128_100001soulhouse.mp3",
+     "mp3": null,
      "prog": "House Of Soul",
      "listen": true
     },
@@ -4593,6 +4620,15 @@
    ],
    "eps": [
     {
+     "id": "123161",
+     "t": "Kulcha Shak",
+     "d": 1797109200,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261212_160000kulcha.mp3",
+     "prog": "Kulcha Shak",
+     "listen": true
+    },
+    {
      "id": "123062",
      "t": "Kulcha Shak",
      "d": 1796504400,
@@ -4606,7 +4642,7 @@
      "t": "Kulcha Shak",
      "d": 1795899601,
      "len": "2:00:02",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261128_160001kulcha.mp3",
+     "mp3": null,
      "prog": "Kulcha Shak",
      "listen": true
     },
