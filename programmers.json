@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-13T02:36:43.497Z",
+ "generatedAt": "2026-12-14T02:22:14.664Z",
  "count": 29,
  "cats": [
   "Music",
@@ -566,6 +566,15 @@
    ],
    "eps": [
     {
+     "id": "123172",
+     "t": "Latin Flavor Classic Edition",
+     "d": 1797202800,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261213_180000latinflimbyers.mp3",
+     "prog": "Latin Flavor Classic Edition",
+     "listen": true
+    },
+    {
      "id": "123073",
      "t": "Latin Flavor Classic Edition",
      "d": 1796598000,
@@ -579,7 +588,7 @@
      "t": "Latin Flavor Classic Edition",
      "d": 1795993200,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261129_180000latinflimbyers.mp3",
+     "mp3": null,
      "prog": "Latin Flavor Classic Edition",
      "listen": true
     },
@@ -1107,7 +1116,7 @@
      "t": "Konbit Lakay",
      "d": 1792018800,
      "len": "0:57:56",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261014_190000konbitlsdayiti.mp3",
+     "mp3": null,
      "prog": "Konbit Lakay"
     },
     {
@@ -1191,7 +1200,7 @@
      "prog": "Konbit Lakay"
     }
    ],
-   "audio": 9
+   "audio": 8
   },
   {
    "slug": "tom-cole",
@@ -1230,6 +1239,15 @@
    ],
    "eps": [
     {
+     "id": "123168",
+     "t": "G-Strings",
+     "d": 1797170400,
+     "len": "3:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261213_090000gstringomecole.mp3",
+     "prog": "G-Strings",
+     "listen": true
+    },
+    {
      "id": "123069",
      "t": "G-Strings",
      "d": 1796565600,
@@ -1243,7 +1261,7 @@
      "t": "G-Strings",
      "d": 1795960800,
      "len": "3:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261129_090000gstringomecole.mp3",
+     "mp3": null,
      "prog": "G-Strings",
      "listen": true
     },
@@ -2245,6 +2263,15 @@
    ],
    "eps": [
     {
+     "id": "123170",
+     "t": "Open Sky",
+     "d": 1797188401,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261213_140001opensky.mp3",
+     "prog": "Open Sky",
+     "listen": true
+    },
+    {
      "id": "123071",
      "t": "Open Sky",
      "d": 1796583600,
@@ -2258,7 +2285,7 @@
      "t": "Open Sky",
      "d": 1795978800,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261129_140000opensky.mp3",
+     "mp3": null,
      "prog": "Open Sky",
      "listen": true
     },
@@ -2714,6 +2741,15 @@
    ],
    "eps": [
     {
+     "id": "123163",
+     "t": "Decipher",
+     "d": 1797127200,
+     "len": "3:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261212_210000deciphersat.mp3",
+     "prog": "Decipher",
+     "listen": true
+    },
+    {
      "id": "123064",
      "t": "Decipher",
      "d": 1796522400,
@@ -2833,7 +2869,7 @@
      "listen": true
     }
    ],
-   "audio": 1
+   "audio": 2
   },
   {
    "slug": "warren-scooter-magruder",
