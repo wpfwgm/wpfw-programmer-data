@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-16T20:11:34.179Z",
- "count": 29,
+ "generatedAt": "2026-12-17T17:07:32.707Z",
+ "count": 31,
  "cats": [
   "Music",
   "Public Access",
@@ -33,7 +33,8 @@
   "Soul Conversations",
   "The Friday Morning Brew",
   "The Southern Soul Party",
-  "Unionism Drives Community!"
+  "Unionism Drives Community!",
+  "Wake Up and Stay Woke"
  ],
  "people": [
   {
@@ -536,6 +537,160 @@
     }
    ],
    "audio": 2
+  },
+  {
+   "slug": "elise-bryant",
+   "name": "Elise Bryant",
+   "role": "Co-host",
+   "programs": [
+    "Labor Heritage Power Hour"
+   ],
+   "bio": [
+    "Elise Bryant is an award-winning playwright, labor educator, and social justice activist who co-hosts the Labor Heritage Power Hour with Chris Garlock on WPFW. Every Thursday at 1 p.m., they explore the songs, stories, and struggles of working people through labor history, arts, and culture. Elise was also “Diva of the Day” on WPFW’s Sophie’s Parlor for seven years and served on the station’s board, as she puts it, “for a hot second.”",
+    "The former executive director of the Labor Heritage Foundation and founding director of the DC Labor Chorus, Elise got her start in the labor movement as a Wobbly, a member of the Industrial Workers of the World. She taught at the University of Michigan Labor Studies Center and the National Labor College. She earned a Master of Science in Organization Development from American University and received the United Association of Labor Educators’ Lifetime Achievement Award that same year.",
+    "In 2017, Elise was elected vice president of CWA/TNG Local 32035 and national president of the Coalition of Labor Union Women (CLUW). Since retiring from both positions, she has remained active in her union, CLUW, and the Labor Heritage Foundation."
+   ],
+   "progInfo": [
+    {
+     "name": "The Labor Heritage Power Hour",
+     "desc": "The art and soul of the American labor movement: songs, stories, and struggles of the working class."
+    }
+   ],
+   "genres": [
+    "Labor",
+    "Labor history",
+    "Arts and culture"
+   ],
+   "photo": "https://static1.squarespace.com/static/62e6d591fbd0f929e5e278f6/6a623c49203b096df6edcce5/6b05efe6f9d89e5769de881c/1797470626793/",
+   "page": "https://www.wpfwdc.org/programmer/eka4a1j4xqi36ucdl1efgxbv0h0a3b",
+   "links": [],
+   "shows": [
+    "dcpolitebarras"
+   ],
+   "cats": [
+    "Public Affairs"
+   ],
+   "days": [
+    4
+   ],
+   "eps": [
+    {
+     "id": "123132",
+     "t": "The Labor Heritage Power Hour",
+     "d": 1796925600,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261210_130000dcpolitebarras.mp3",
+     "prog": "The Labor Heritage Power Hour"
+    },
+    {
+     "id": "123033",
+     "t": "The Labor Heritage Power Hour",
+     "d": 1796320800,
+     "len": "1:00:06",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261203_130000dcpolitebarras.mp3",
+     "prog": "The Labor Heritage Power Hour"
+    },
+    {
+     "id": "122837",
+     "t": "The Labor Heritage Power Hour",
+     "d": 1795111200,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261119_130000dcpolitebarras.mp3",
+     "prog": "The Labor Heritage Power Hour"
+    },
+    {
+     "id": "122738",
+     "t": "The Labor Heritage Power Hour",
+     "d": 1794506400,
+     "len": "1:00:06",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261112_130000dcpolitebarras.mp3",
+     "prog": "The Labor Heritage Power Hour"
+    },
+    {
+     "id": "122639",
+     "t": "The Labor Heritage Power Hour",
+     "d": 1793901600,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261105_130000dcpolitebarras.mp3",
+     "prog": "The Labor Heritage Power Hour"
+    },
+    {
+     "id": "122537",
+     "t": "The Labor Heritage Power Hour",
+     "d": 1793293200,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261029_130000dcpolitebarras.mp3",
+     "prog": "The Labor Heritage Power Hour"
+    },
+    {
+     "id": "122438",
+     "t": "The Labor Heritage Power Hour",
+     "d": 1792688400,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261022_130000dcpolitebarras.mp3",
+     "prog": "The Labor Heritage Power Hour"
+    },
+    {
+     "id": "122338",
+     "t": "The Labor Heritage Power Hour",
+     "d": 1792083600,
+     "len": "0:59:57",
+     "mp3": null,
+     "prog": "The Labor Heritage Power Hour"
+    },
+    {
+     "id": "122241",
+     "t": "The Labor Heritage Power Hour",
+     "d": 1791478800,
+     "len": "1:00:03",
+     "mp3": null,
+     "prog": "The Labor Heritage Power Hour"
+    },
+    {
+     "id": "122141",
+     "t": "The Labor Heritage Power Hour",
+     "d": 1790874000,
+     "len": "1:00:03",
+     "mp3": null,
+     "prog": "The Labor Heritage Power Hour"
+    },
+    {
+     "id": "122042",
+     "t": "The Labor Heritage Power Hour",
+     "d": 1790269200,
+     "len": "1:00:03",
+     "mp3": null,
+     "prog": "The Labor Heritage Power Hour"
+    },
+    {
+     "id": "121946",
+     "t": "The Labor Heritage Power Hour",
+     "pithy": "How '9 to 5' came out of a real meeting",
+     "d": 1789664401,
+     "len": "1:00:03",
+     "mp3": null,
+     "prog": "The Labor Heritage Power Hour"
+    },
+    {
+     "id": "121847",
+     "t": "The Labor Heritage Power Hour",
+     "pithy": "The tapestry Sean Fain recognized himself in",
+     "d": 1789059600,
+     "len": "0:59:56",
+     "mp3": null,
+     "prog": "The Labor Heritage Power Hour"
+    },
+    {
+     "id": "121748",
+     "t": "The Labor Heritage Power Hour",
+     "pithy": "Transcending: labor's largest public artwork",
+     "d": 1788454800,
+     "len": "1:00:04",
+     "mp3": null,
+     "prog": "The Labor Heritage Power Hour"
+    }
+   ],
+   "audio": 7
   },
   {
    "slug": "jim-byers",
@@ -1066,6 +1221,14 @@
    ],
    "eps": [
     {
+     "id": "123221",
+     "t": "Konbit Lakay",
+     "d": 1797465600,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261216_190000konbitlsdayiti.mp3",
+     "prog": "Konbit Lakay"
+    },
+    {
      "id": "123121",
      "t": "Konbit Lakay",
      "d": 1796860801,
@@ -1218,7 +1381,7 @@
      "prog": "Konbit Lakay"
     }
    ],
-   "audio": 8
+   "audio": 9
   },
   {
    "slug": "tom-cole",
@@ -1521,14 +1684,6 @@
      "id": "122141",
      "t": "The Labor Heritage Power Hour",
      "d": 1790874000,
-     "len": "1:00:03",
-     "mp3": null,
-     "prog": "The Labor Heritage Power Hour"
-    },
-    {
-     "id": "122042",
-     "t": "The Labor Heritage Power Hour",
-     "d": 1790269200,
      "len": "1:00:03",
      "mp3": null,
      "prog": "The Labor Heritage Power Hour"
@@ -4136,6 +4291,15 @@
    ],
    "eps": [
     {
+     "id": "123218",
+     "t": "Jazz and Justice - Sophie's Parlor",
+     "d": 1797451200,
+     "len": "2:00:00",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261216_150000jjsophie.mp3",
+     "prog": "Jazz and Justice - Sophie's Parlor",
+     "listen": true
+    },
+    {
      "id": "123118",
      "t": "Jazz and Justice - Sophie's Parlor",
      "d": 1796846400,
@@ -4149,7 +4313,7 @@
      "t": "Jazz and Justice - Sophie's Parlor",
      "d": 1796241600,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261202_150000jjsophie.mp3",
+     "mp3": null,
      "prog": "Jazz and Justice - Sophie's Parlor",
      "listen": true
     },
@@ -4697,6 +4861,212 @@
     }
    ],
    "audio": 2
+  },
+  {
+   "slug": "dr-e-faye-williams",
+   "name": "Dr. E. Faye Williams",
+   "role": "Host",
+   "programs": [
+    "Wake Up and Stay Woke"
+   ],
+   "bio": [
+    "Dr. E. Faye Williams, Esq., is a lawyer, an author, President Emerita of the National Congress of Black Women, former teacher, professor of law and now President of The Dick Gregory Society. She has authored several books⎯her most recent a memoir entitled THIS IS ME. And is executive producer and host of WAKE UP AND STAY WOKE, a public affairs radio program in memory of Mr. Dick Gregory on WPFW 89.3FM .",
+    "She became the first African American to run an ambitious campaign for U.S. Congress in Louisiana. After being declared the winner, results were reversed. Her historic candidacy inspired other African American New Orleanians to run for office and win, helping pave the way for continued Black representation in Congress.",
+    "She is a civil and human rights advocate, and has worked for Mayor Marion Barry as Chief of Staff, Congressman Mervyn Dymally, and Presidents Bill Clinton and Barack Obama.",
+    "She holds three doctorate degrees, a master's degree, and an undergraduate degree from Grambling State University.",
+    "She has served as leader of several chapters of the National Education Association, including as Director of the Overseas Education Association.",
+    "Awards for her work are too many to mention, but to name a few: the National Association for the Advancement of Colored People Legacy Award, a recipient of the Charles Evers Award from the National Policy Alliance, named one of Ebony Magazine's Most Influential Black Americans, a Ford Freedom’s Sisters award from the Ford Motor Company, featured on the HistoryMakers and more.",
+    "She is a proud member of the Delta Sigma Theta Sorority, a daughter of Louisiana, and has traveled everywhere in the world she has ever wanted to go!"
+   ],
+   "progInfo": [
+    {
+     "name": "Wake Up, Stay Woke",
+     "desc": "A weekly public affairs program on WPFW where host Faye Williams brings community voices together around Black history, health, politics, and family."
+    }
+   ],
+   "photo": "https://static1.squarespace.com/static/62e6d591fbd0f929e5e278f6/6a623c49203b096df6edcce5/6b23339c7c784e6585f3025d/1797471636096/",
+   "page": "https://www.wpfwdc.org/programmer/dr-e-faye-williams",
+   "links": [],
+   "shows": [
+    "wakeupstaywoke"
+   ],
+   "cats": [
+    "Public Affairs"
+   ],
+   "days": [
+    3
+   ],
+   "eps": [
+    {
+     "id": "123213",
+     "t": "Wake Up, Stay Woke",
+     "d": 1797433200,
+     "len": "1:00:02",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261216_100000wakeupstaywoke.mp3",
+     "prog": "Wake Up, Stay Woke"
+    },
+    {
+     "id": "123113",
+     "t": "Wake Up, Stay Woke",
+     "d": 1796828401,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261209_100001wakeupstaywoke.mp3",
+     "prog": "Wake Up, Stay Woke"
+    },
+    {
+     "id": "123014",
+     "t": "Wake Up, Stay Woke",
+     "d": 1796223600,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261202_100000wakeupstaywoke.mp3",
+     "prog": "Wake Up, Stay Woke"
+    },
+    {
+     "id": "122917",
+     "t": "Wake Up, Stay Woke",
+     "d": 1795618801,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261125_100001wakeupstaywoke.mp3",
+     "prog": "Wake Up, Stay Woke"
+    },
+    {
+     "id": "122818",
+     "t": "Wake Up, Stay Woke",
+     "d": 1795014000,
+     "len": "1:00:06",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261118_100000wakeupstaywoke.mp3",
+     "prog": "Wake Up, Stay Woke"
+    },
+    {
+     "id": "122719",
+     "t": "Wake Up, Stay Woke",
+     "d": 1794409200,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261111_100000wakeupstaywoke.mp3",
+     "prog": "Wake Up, Stay Woke"
+    },
+    {
+     "id": "122620",
+     "t": "Wake Up, Stay Woke",
+     "d": 1793804400,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261104_100000wakeupstaywoke.mp3",
+     "prog": "Wake Up, Stay Woke"
+    },
+    {
+     "id": "122518",
+     "t": "Wake Up, Stay Woke",
+     "d": 1793196000,
+     "len": "1:00:06",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261028_100000wakeupstaywoke.mp3",
+     "prog": "Wake Up, Stay Woke"
+    },
+    {
+     "id": "122419",
+     "t": "Wake Up, Stay Woke",
+     "d": 1792591201,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261021_100001wakeupstaywoke.mp3",
+     "prog": "Wake Up, Stay Woke"
+    },
+    {
+     "id": "122319",
+     "t": "Wake Up, Stay Woke",
+     "d": 1791986400,
+     "len": "1:00:03",
+     "mp3": null,
+     "prog": "Wake Up, Stay Woke"
+    },
+    {
+     "id": "122221",
+     "t": "Wake Up, Stay Woke",
+     "d": 1791381600,
+     "len": "1:00:03",
+     "mp3": null,
+     "prog": "Wake Up, Stay Woke"
+    },
+    {
+     "id": "122122",
+     "t": "Wake Up, Stay Woke",
+     "d": 1790776800,
+     "len": "1:00:06",
+     "mp3": null,
+     "prog": "Wake Up, Stay Woke"
+    },
+    {
+     "id": "121927",
+     "t": "Wake Up, Stay Woke",
+     "pithy": "Cuba's infant mortality under sanctions",
+     "d": 1789567200,
+     "len": "1:00:03",
+     "mp3": null,
+     "prog": "Wake Up, Stay Woke"
+    },
+    {
+     "id": "121828",
+     "t": "Wake Up, Stay Woke",
+     "pithy": "Who actually built the U.S. Capitol",
+     "d": 1788962400,
+     "len": "1:00:03",
+     "mp3": null,
+     "prog": "Wake Up, Stay Woke"
+    },
+    {
+     "id": "121729",
+     "t": "Wake Up, Stay Woke",
+     "pithy": "Sharon Pratt on what the documentary recovers",
+     "d": 1788357600,
+     "len": "1:00:06",
+     "mp3": null,
+     "prog": "Wake Up, Stay Woke"
+    },
+    {
+     "id": "121630",
+     "t": "Wake Up, Stay Woke",
+     "pithy": "A delegation returns from Cuba",
+     "d": 1787752800,
+     "len": "1:00:03",
+     "mp3": null,
+     "prog": "Wake Up, Stay Woke"
+    },
+    {
+     "id": "121531",
+     "t": "Wake Up, Stay Woke",
+     "pithy": "The grandmother who did three heads that morning",
+     "d": 1787148000,
+     "len": "1:00:03",
+     "mp3": null,
+     "prog": "Wake Up, Stay Woke"
+    },
+    {
+     "id": "121427",
+     "t": "Wake Up, Stay Woke",
+     "pithy": "The unopened mail that signals dementia",
+     "d": 1786543200,
+     "len": "1:00:03",
+     "mp3": null,
+     "prog": "Wake Up, Stay Woke"
+    },
+    {
+     "id": "121327",
+     "t": "Wake Up, Stay Woke",
+     "pithy": "Fatherlessness, not violence, as the root problem",
+     "d": 1785938400,
+     "len": "0:59:56",
+     "mp3": null,
+     "prog": "Wake Up, Stay Woke"
+    },
+    {
+     "id": "121221",
+     "t": "Wake Up, Stay Woke",
+     "pithy": "Baltimore youth before the Congressional Black Caucus",
+     "d": 1785333600,
+     "len": "0:59:46",
+     "mp3": null,
+     "prog": "Wake Up, Stay Woke"
+    }
+   ],
+   "audio": 9
   },
   {
    "slug": "dj-zeelion",
