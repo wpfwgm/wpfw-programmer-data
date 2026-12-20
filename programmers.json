@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-19T15:43:32.637Z",
+ "generatedAt": "2026-12-20T15:58:01.914Z",
  "count": 31,
  "cats": [
   "Music",
@@ -72,6 +72,15 @@
    ],
    "eps": [
     {
+     "id": "123262",
+     "t": "Kulcha Shak",
+     "d": 1797714000,
+     "len": "2:00:04",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261219_160000kulcha.mp3",
+     "prog": "Kulcha Shak",
+     "listen": true
+    },
+    {
      "id": "123161",
      "t": "Kulcha Shak",
      "d": 1797109200,
@@ -85,7 +94,7 @@
      "t": "Kulcha Shak",
      "d": 1796504400,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261205_160000kulcha.mp3",
+     "mp3": null,
      "prog": "Kulcha Shak",
      "listen": true
     },
@@ -909,6 +918,15 @@
    ],
    "eps": [
     {
+     "id": "123260",
+     "t": "Southern Soul Party",
+     "d": 1797699600,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261219_120000southesoulparty.mp3",
+     "prog": "Southern Soul Party",
+     "listen": true
+    },
+    {
      "id": "123159",
      "t": "Southern Soul Party",
      "d": 1797094800,
@@ -922,7 +940,7 @@
      "t": "Southern Soul Party",
      "d": 1796490000,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261205_120000southesoulparty.mp3",
+     "mp3": null,
      "prog": "Southern Soul Party",
      "listen": true
     },
@@ -2989,6 +3007,15 @@
    ],
    "eps": [
     {
+     "id": "123264",
+     "t": "Decipher",
+     "d": 1797732000,
+     "len": "3:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261219_210000deciphersat.mp3",
+     "prog": "Decipher",
+     "listen": true
+    },
+    {
      "id": "123163",
      "t": "Decipher",
      "d": 1797127200,
@@ -3002,7 +3029,7 @@
      "t": "Decipher",
      "d": 1796522400,
      "len": "3:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261205_210000deciphersat.mp3",
+     "mp3": null,
      "prog": "Decipher",
      "listen": true
     },
@@ -3557,7 +3584,7 @@
      "t": "Community Watch & Comment - Tuesday",
      "d": 1792508401,
      "len": "1:00:02",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261020_110001comcomb.mp3",
+     "mp3": null,
      "prog": "Community Watch & Comment - Tuesday"
     },
     {
@@ -3674,7 +3701,7 @@
      "prog": "Community Watch & Comment - Tuesday"
     }
    ],
-   "audio": 9
+   "audio": 8
   },
   {
    "slug": "dj-lance-reynolds",
@@ -3713,6 +3740,15 @@
    ],
    "eps": [
     {
+     "id": "123259",
+     "t": "House Of Soul",
+     "d": 1797692400,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261219_100000soulhouse.mp3",
+     "prog": "House Of Soul",
+     "listen": true
+    },
+    {
      "id": "123158",
      "t": "House Of Soul",
      "d": 1797087601,
@@ -3726,7 +3762,7 @@
      "t": "House Of Soul",
      "d": 1796482800,
      "len": "2:00:06",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261205_100000soulhouse.mp3",
+     "mp3": null,
      "prog": "House Of Soul",
      "listen": true
     },
@@ -5197,6 +5233,15 @@
    ],
    "eps": [
     {
+     "id": "123262",
+     "t": "Kulcha Shak",
+     "d": 1797714000,
+     "len": "2:00:04",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261219_160000kulcha.mp3",
+     "prog": "Kulcha Shak",
+     "listen": true
+    },
+    {
      "id": "123161",
      "t": "Kulcha Shak",
      "d": 1797109200,
@@ -5210,7 +5255,7 @@
      "t": "Kulcha Shak",
      "d": 1796504400,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261205_160000kulcha.mp3",
+     "mp3": null,
      "prog": "Kulcha Shak",
      "listen": true
     },
