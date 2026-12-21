@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-20T15:58:01.914Z",
+ "generatedAt": "2026-12-21T20:06:15.310Z",
  "count": 31,
  "cats": [
   "Music",
@@ -652,7 +652,7 @@
      "t": "The Labor Heritage Power Hour",
      "d": 1792688400,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261022_130000dcpolitebarras.mp3",
+     "mp3": null,
      "prog": "The Labor Heritage Power Hour"
     },
     {
@@ -715,7 +715,7 @@
      "prog": "The Labor Heritage Power Hour"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "jim-byers",
@@ -755,6 +755,15 @@
    ],
    "eps": [
     {
+     "id": "123273",
+     "t": "Latin Flavor Classic Edition",
+     "d": 1797807600,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261220_180000latinflimbyers.mp3",
+     "prog": "Latin Flavor Classic Edition",
+     "listen": true
+    },
+    {
      "id": "123172",
      "t": "Latin Flavor Classic Edition",
      "d": 1797202800,
@@ -768,7 +777,7 @@
      "t": "Latin Flavor Classic Edition",
      "d": 1796598000,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261206_180000latinflimbyers.mp3",
+     "mp3": null,
      "prog": "Latin Flavor Classic Edition",
      "listen": true
     },
@@ -1087,6 +1096,15 @@
    ],
    "eps": [
     {
+     "id": "123278",
+     "t": "Morning Brew Jazz Notes Edition feat. Union City Radio",
+     "d": 1797847200,
+     "len": "3:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261221_050000amaltmon.mp3",
+     "prog": "Morning Brew Jazz Notes Edition feat. Union City Radio",
+     "listen": true
+    },
+    {
      "id": "123177",
      "t": "Morning Brew Jazz Notes Edition feat. Union City Radio",
      "d": 1797242400,
@@ -1100,7 +1118,7 @@
      "t": "Morning Brew Jazz Notes Edition feat. Union City Radio",
      "d": 1796637600,
      "len": "3:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261207_050000amaltmon.mp3",
+     "mp3": null,
      "prog": "Morning Brew Jazz Notes Edition feat. Union City Radio",
      "listen": true
     },
@@ -1323,7 +1341,7 @@
      "t": "Konbit Lakay",
      "d": 1792623700,
      "len": "0:58:23",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261021_190140konbitlsdayiti.mp3",
+     "mp3": null,
      "prog": "Konbit Lakay"
     },
     {
@@ -1415,7 +1433,7 @@
      "prog": "Konbit Lakay"
     }
    ],
-   "audio": 9
+   "audio": 8
   },
   {
    "slug": "tom-cole",
@@ -1454,6 +1472,15 @@
    ],
    "eps": [
     {
+     "id": "123269",
+     "t": "G-Strings",
+     "d": 1797775200,
+     "len": "2:59:59",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261220_090000gstringomecole.mp3",
+     "prog": "G-Strings",
+     "listen": true
+    },
+    {
      "id": "123168",
      "t": "G-Strings",
      "d": 1797170400,
@@ -1467,7 +1494,7 @@
      "t": "G-Strings",
      "d": 1796565600,
      "len": "3:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261206_090000gstringomecole.mp3",
+     "mp3": null,
      "prog": "G-Strings",
      "listen": true
     },
@@ -1703,7 +1730,7 @@
      "t": "The Labor Heritage Power Hour",
      "d": 1792688400,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261022_130000dcpolitebarras.mp3",
+     "mp3": null,
      "prog": "The Labor Heritage Power Hour"
     },
     {
@@ -1794,7 +1821,7 @@
      "prog": "The Labor Heritage Power Hour"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "craig-hall",
@@ -2511,6 +2538,15 @@
    ],
    "eps": [
     {
+     "id": "123271",
+     "t": "Open Sky",
+     "d": 1797793201,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261220_140001opensky.mp3",
+     "prog": "Open Sky",
+     "listen": true
+    },
+    {
      "id": "123170",
      "t": "Open Sky",
      "d": 1797188401,
@@ -2524,7 +2560,7 @@
      "t": "Open Sky",
      "d": 1796583600,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261206_140000opensky.mp3",
+     "mp3": null,
      "prog": "Open Sky",
      "listen": true
     },
@@ -5094,7 +5130,7 @@
      "t": "Wake Up, Stay Woke",
      "d": 1792591201,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261021_100001wakeupstaywoke.mp3",
+     "mp3": null,
      "prog": "Wake Up, Stay Woke"
     },
     {
@@ -5194,7 +5230,7 @@
      "prog": "Wake Up, Stay Woke"
     }
    ],
-   "audio": 9
+   "audio": 8
   },
   {
    "slug": "dj-zeelion",
