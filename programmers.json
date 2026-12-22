@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-21T20:06:15.310Z",
+ "generatedAt": "2026-12-22T17:52:37.797Z",
  "count": 31,
  "cats": [
   "Music",
@@ -303,7 +303,7 @@
      "t": "Unionism Drives Community",
      "d": 1792702800,
      "len": "0:59:49",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261022_170000unionismdrivescommunit.mp3",
+     "mp3": null,
      "prog": "Unionism Drives Community"
     },
     {
@@ -402,7 +402,7 @@
      "prog": "Unionism Drives Community"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "derrick-weston-brown",
@@ -2255,7 +2255,7 @@
      "t": "#UMustLearn",
      "d": 1792706400,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261022_180000umustlearn.mp3",
+     "mp3": null,
      "prog": "#UMustLearn"
     },
     {
@@ -2319,7 +2319,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "daryl-howard",
@@ -2420,7 +2420,7 @@
      "t": "#UMustLearn",
      "d": 1792706400,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261022_180000umustlearn.mp3",
+     "mp3": null,
      "prog": "#UMustLearn"
     },
     {
@@ -2492,7 +2492,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "willard-jenkins",
@@ -2709,6 +2709,15 @@
    ],
    "eps": [
     {
+     "id": "123286",
+     "t": "Jazz and Justice - African Deep Thought",
+     "d": 1797883200,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261221_150000jjdeepthought.mp3",
+     "prog": "Jazz and Justice - African Deep Thought",
+     "listen": true
+    },
+    {
      "id": "123185",
      "t": "Jazz and Justice - African Deep Thought",
      "d": 1797278400,
@@ -2722,7 +2731,7 @@
      "t": "Jazz and Justice - African Deep Thought",
      "d": 1796673600,
      "len": "1:55:34",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261207_150000jjdeepthought.mp3",
+     "mp3": null,
      "prog": "Jazz and Justice - African Deep Thought",
      "listen": true
     },
@@ -4006,7 +4015,7 @@
      "t": "#UMustLearn",
      "d": 1792706400,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261022_180000umustlearn.mp3",
+     "mp3": null,
      "prog": "#UMustLearn"
     },
     {
@@ -4061,7 +4070,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "candy-shannon",
@@ -4799,7 +4808,7 @@
      "t": "#UMustLearn",
      "d": 1792706400,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261022_180000umustlearn.mp3",
+     "mp3": null,
      "prog": "#UMustLearn"
     },
     {
@@ -4854,7 +4863,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "craig-williams",
