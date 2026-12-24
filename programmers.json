@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-23T17:46:02.901Z",
+ "generatedAt": "2026-12-24T17:35:13.324Z",
  "count": 31,
  "cats": [
   "Music",
@@ -1282,6 +1282,14 @@
    ],
    "eps": [
     {
+     "id": "123321",
+     "t": "Konbit Lakay",
+     "d": 1798070401,
+     "len": "1:00:05",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261223_190001konbitlsdayiti.mp3",
+     "prog": "Konbit Lakay"
+    },
+    {
      "id": "123221",
      "t": "Konbit Lakay",
      "d": 1797465600,
@@ -1442,7 +1450,7 @@
      "prog": "Konbit Lakay"
     }
    ],
-   "audio": 8
+   "audio": 9
   },
   {
    "slug": "tom-cole",
@@ -2901,6 +2909,15 @@
    ],
    "eps": [
     {
+     "id": "123324",
+     "t": "Jam Session - Life Music",
+     "d": 1798088401,
+     "len": "2:00:05",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261224_000001jamsesslifemusi.mp3",
+     "prog": "Jam Session - Life Music",
+     "listen": true
+    },
+    {
      "id": "123224",
      "t": "Jam Session - Life Music",
      "d": 1797483600,
@@ -2914,7 +2931,7 @@
      "t": "Jam Session - Life Music",
      "d": 1796878800,
      "len": "2:00:06",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261210_000000jamsesslifemusi.mp3",
+     "mp3": null,
      "prog": "Jam Session - Life Music",
      "listen": true
     },
@@ -4499,6 +4516,15 @@
    ],
    "eps": [
     {
+     "id": "123318",
+     "t": "Jazz and Justice - Sophie's Parlor",
+     "d": 1798056000,
+     "len": "2:00:06",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261223_150000jjsophie.mp3",
+     "prog": "Jazz and Justice - Sophie's Parlor",
+     "listen": true
+    },
+    {
      "id": "123218",
      "t": "Jazz and Justice - Sophie's Parlor",
      "d": 1797451200,
@@ -4512,7 +4538,7 @@
      "t": "Jazz and Justice - Sophie's Parlor",
      "d": 1796846400,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261209_150000jjsophie.mp3",
+     "mp3": null,
      "prog": "Jazz and Justice - Sophie's Parlor",
      "listen": true
     },
@@ -4958,6 +4984,15 @@
    ],
    "eps": [
     {
+     "id": "123326",
+     "t": "Morning Brew Classic Jazz Edition feat. Union City Radio",
+     "d": 1798106400,
+     "len": "3:00:06",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261224_050000amalt.mp3",
+     "prog": "Morning Brew Classic Jazz Edition feat. Union City Radio",
+     "listen": true
+    },
+    {
      "id": "123226",
      "t": "Morning Brew Classic Jazz Edition feat. Union City Radio",
      "d": 1797501600,
@@ -4971,7 +5006,7 @@
      "t": "Morning Brew Classic Jazz Edition feat. Union City Radio",
      "d": 1796896800,
      "len": "3:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261210_050000amalt.mp3",
+     "mp3": null,
      "prog": "Morning Brew Classic Jazz Edition feat. Union City Radio",
      "listen": true
     },
