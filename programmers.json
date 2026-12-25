@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-24T17:35:13.324Z",
+ "generatedAt": "2026-12-25T17:30:34.780Z",
  "count": 31,
  "cats": [
   "Music",
@@ -243,6 +243,14 @@
    ],
    "eps": [
     {
+     "id": "123335",
+     "t": "Unionism Drives Community",
+     "d": 1798149600,
+     "len": "1:00:06",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261224_170000unionismdrivescommunit.mp3",
+     "prog": "Unionism Drives Community"
+    },
+    {
      "id": "123235",
      "t": "Unionism Drives Community",
      "d": 1797544800,
@@ -402,7 +410,7 @@
      "prog": "Unionism Drives Community"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "derrick-weston-brown",
@@ -601,6 +609,14 @@
    ],
    "eps": [
     {
+     "id": "123332",
+     "t": "The Labor Heritage Power Hour",
+     "d": 1798135200,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261224_130000dcpolitebarras.mp3",
+     "prog": "The Labor Heritage Power Hour"
+    },
+    {
      "id": "123232",
      "t": "The Labor Heritage Power Hour",
      "d": 1797530400,
@@ -724,7 +740,7 @@
      "prog": "The Labor Heritage Power Hour"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "jim-byers",
@@ -1687,6 +1703,14 @@
    ],
    "eps": [
     {
+     "id": "123332",
+     "t": "The Labor Heritage Power Hour",
+     "d": 1798135200,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261224_130000dcpolitebarras.mp3",
+     "prog": "The Labor Heritage Power Hour"
+    },
+    {
      "id": "123232",
      "t": "The Labor Heritage Power Hour",
      "d": 1797530400,
@@ -1838,7 +1862,7 @@
      "prog": "The Labor Heritage Power Hour"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "craig-hall",
@@ -2229,6 +2253,14 @@
    ],
    "eps": [
     {
+     "id": "123336",
+     "t": "#UMustLearn",
+     "d": 1798153200,
+     "len": "1:00:06",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261224_180000umustlearn.mp3",
+     "prog": "#UMustLearn"
+    },
+    {
      "id": "123236",
      "t": "#UMustLearn",
      "d": 1797548400,
@@ -2353,7 +2385,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "daryl-howard",
@@ -2393,6 +2425,14 @@
     4
    ],
    "eps": [
+    {
+     "id": "123336",
+     "t": "#UMustLearn",
+     "d": 1798153200,
+     "len": "1:00:06",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261224_180000umustlearn.mp3",
+     "prog": "#UMustLearn"
+    },
     {
      "id": "123236",
      "t": "#UMustLearn",
@@ -2526,7 +2566,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "willard-jenkins",
@@ -3266,6 +3306,15 @@
    ],
    "eps": [
     {
+     "id": "123331",
+     "t": "Don't Forget The Blues-Scooter Magruder",
+     "d": 1798131600,
+     "len": "0:59:42",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261224_120000dontforgebluesthurs.mp3",
+     "prog": "Don't Forget The Blues-Scooter Magruder",
+     "listen": true
+    },
+    {
      "id": "123231",
      "t": "Don't Forget The Blues-Scooter Magruder",
      "d": 1797526801,
@@ -3279,7 +3328,7 @@
      "t": "Don't Forget The Blues-Scooter Magruder",
      "d": 1796922000,
      "len": "0:59:56",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261210_120000dontforgebluesthurs.mp3",
+     "mp3": null,
      "prog": "Don't Forget The Blues-Scooter Magruder",
      "listen": true
     },
@@ -4015,6 +4064,14 @@
    ],
    "eps": [
     {
+     "id": "123336",
+     "t": "#UMustLearn",
+     "d": 1798153200,
+     "len": "1:00:06",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261224_180000umustlearn.mp3",
+     "prog": "#UMustLearn"
+    },
+    {
      "id": "123236",
      "t": "#UMustLearn",
      "d": 1797548400,
@@ -4130,7 +4187,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "candy-shannon",
@@ -4180,7 +4237,7 @@
      "t": "Morning Brew Jazz Edition feat. Union City Radio",
      "d": 1796983200,
      "len": "3:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261211_050000amaltfri.mp3",
+     "mp3": null,
      "prog": "Morning Brew Jazz Edition feat. Union City Radio",
      "listen": true
     },
@@ -4313,7 +4370,7 @@
      "listen": true
     }
    ],
-   "audio": 2
+   "audio": 1
   },
   {
    "slug": "dj-nate-d-skate",
@@ -4835,6 +4892,14 @@
    ],
    "eps": [
     {
+     "id": "123336",
+     "t": "#UMustLearn",
+     "d": 1798153200,
+     "len": "1:00:06",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261224_180000umustlearn.mp3",
+     "prog": "#UMustLearn"
+    },
+    {
      "id": "123236",
      "t": "#UMustLearn",
      "d": 1797548400,
@@ -4950,7 +5015,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "craig-williams",
