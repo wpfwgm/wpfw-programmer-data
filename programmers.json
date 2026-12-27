@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-26T16:47:11.651Z",
+ "generatedAt": "2026-12-27T17:17:23.773Z",
  "count": 31,
  "cats": [
   "Music",
@@ -72,6 +72,15 @@
    ],
    "eps": [
     {
+     "id": "123357",
+     "t": "Kulcha Shak",
+     "d": 1798318800,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261226_160000kulcha.mp3",
+     "prog": "Kulcha Shak",
+     "listen": true
+    },
+    {
      "id": "123262",
      "t": "Kulcha Shak",
      "d": 1797714000,
@@ -85,7 +94,7 @@
      "t": "Kulcha Shak",
      "d": 1797109200,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261212_160000kulcha.mp3",
+     "mp3": null,
      "prog": "Kulcha Shak",
      "listen": true
     },
@@ -952,6 +961,15 @@
    ],
    "eps": [
     {
+     "id": "123355",
+     "t": "Southern Soul Party",
+     "d": 1798304400,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261226_120000southesoulparty.mp3",
+     "prog": "Southern Soul Party",
+     "listen": true
+    },
+    {
      "id": "123260",
      "t": "Southern Soul Party",
      "d": 1797699600,
@@ -965,7 +983,7 @@
      "t": "Southern Soul Party",
      "d": 1797094800,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261212_120000southesoulparty.mp3",
+     "mp3": null,
      "prog": "Southern Soul Party",
      "listen": true
     },
@@ -1518,7 +1536,7 @@
      "t": "G-Strings",
      "d": 1797170400,
      "len": "3:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261213_090000gstringomecole.mp3",
+     "mp3": null,
      "prog": "G-Strings",
      "listen": true
     },
@@ -1642,7 +1660,7 @@
      "listen": true
     }
    ],
-   "audio": 2
+   "audio": 1
   },
   {
    "slug": "violetta-diamond",
@@ -2045,7 +2063,7 @@
      "t": "Voices With Vision",
      "d": 1793106000,
      "len": "1:00:06",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261027_090000voiceswdiocoop.mp3",
+     "mp3": null,
      "prog": "Voices With Vision"
     },
     {
@@ -2218,7 +2236,7 @@
      "prog": "Voices With Vision"
     }
    ],
-   "audio": 11
+   "audio": 10
   },
   {
    "slug": "daman-harris",
@@ -3135,6 +3153,15 @@
    ],
    "eps": [
     {
+     "id": "123359",
+     "t": "Decipher",
+     "d": 1798336800,
+     "len": "3:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261226_210000deciphersat.mp3",
+     "prog": "Decipher",
+     "listen": true
+    },
+    {
      "id": "123264",
      "t": "Decipher",
      "d": 1797732000,
@@ -3148,7 +3175,7 @@
      "t": "Decipher",
      "d": 1797127200,
      "len": "3:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261212_210000deciphersat.mp3",
+     "mp3": null,
      "prog": "Decipher",
      "listen": true
     },
@@ -3730,7 +3757,7 @@
      "t": "Community Watch & Comment - Tuesday",
      "d": 1793113200,
      "len": "1:00:06",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261027_110000comcomb.mp3",
+     "mp3": null,
      "prog": "Community Watch & Comment - Tuesday"
     },
     {
@@ -3855,7 +3882,7 @@
      "prog": "Community Watch & Comment - Tuesday"
     }
    ],
-   "audio": 9
+   "audio": 8
   },
   {
    "slug": "dj-lance-reynolds",
@@ -3894,6 +3921,15 @@
    ],
    "eps": [
     {
+     "id": "123354",
+     "t": "House Of Soul",
+     "d": 1798297200,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261226_100000soulhouse.mp3",
+     "prog": "House Of Soul",
+     "listen": true
+    },
+    {
      "id": "123259",
      "t": "House Of Soul",
      "d": 1797692400,
@@ -3907,7 +3943,7 @@
      "t": "House Of Soul",
      "d": 1797087601,
      "len": "2:00:02",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261212_100001soulhouse.mp3",
+     "mp3": null,
      "prog": "House Of Soul",
      "listen": true
     },
@@ -5300,7 +5336,7 @@
      "t": "Wake Up, Stay Woke",
      "d": 1793196000,
      "len": "1:00:06",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261028_100000wakeupstaywoke.mp3",
+     "mp3": null,
      "prog": "Wake Up, Stay Woke"
     },
     {
@@ -5408,7 +5444,7 @@
      "prog": "Wake Up, Stay Woke"
     }
    ],
-   "audio": 9
+   "audio": 8
   },
   {
    "slug": "dj-zeelion",
@@ -5447,6 +5483,15 @@
    ],
    "eps": [
     {
+     "id": "123357",
+     "t": "Kulcha Shak",
+     "d": 1798318800,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261226_160000kulcha.mp3",
+     "prog": "Kulcha Shak",
+     "listen": true
+    },
+    {
      "id": "123262",
      "t": "Kulcha Shak",
      "d": 1797714000,
@@ -5460,7 +5505,7 @@
      "t": "Kulcha Shak",
      "d": 1797109200,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261212_160000kulcha.mp3",
+     "mp3": null,
      "prog": "Kulcha Shak",
      "listen": true
     },
