@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-27T17:17:23.773Z",
+ "generatedAt": "2026-12-28T21:24:01.225Z",
  "count": 31,
  "cats": [
   "Music",
@@ -789,6 +789,15 @@
    ],
    "eps": [
     {
+     "id": "123368",
+     "t": "Latin Flavor Classic Edition",
+     "d": 1798412401,
+     "len": "2:00:02",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261227_180001latinflimbyers.mp3",
+     "prog": "Latin Flavor Classic Edition",
+     "listen": true
+    },
+    {
      "id": "123273",
      "t": "Latin Flavor Classic Edition",
      "d": 1797807600,
@@ -802,7 +811,7 @@
      "t": "Latin Flavor Classic Edition",
      "d": 1797202800,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261213_180000latinflimbyers.mp3",
+     "mp3": null,
      "prog": "Latin Flavor Classic Edition",
      "listen": true
     },
@@ -1139,6 +1148,15 @@
    ],
    "eps": [
     {
+     "id": "123373",
+     "t": "Morning Brew Jazz Notes Edition feat. Union City Radio",
+     "d": 1798452000,
+     "len": "3:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261228_050000amaltmon.mp3",
+     "prog": "Morning Brew Jazz Notes Edition feat. Union City Radio",
+     "listen": true
+    },
+    {
      "id": "123278",
      "t": "Morning Brew Jazz Notes Edition feat. Union City Radio",
      "d": 1797847200,
@@ -1152,7 +1170,7 @@
      "t": "Morning Brew Jazz Notes Edition feat. Union City Radio",
      "d": 1797242400,
      "len": "3:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261214_050000amaltmon.mp3",
+     "mp3": null,
      "prog": "Morning Brew Jazz Notes Edition feat. Union City Radio",
      "listen": true
     },
@@ -1384,7 +1402,7 @@
      "t": "Konbit Lakay",
      "d": 1793228400,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261028_190000konbitlsdayiti.mp3",
+     "mp3": null,
      "prog": "Konbit Lakay"
     },
     {
@@ -1484,7 +1502,7 @@
      "prog": "Konbit Lakay"
     }
    ],
-   "audio": 9
+   "audio": 8
   },
   {
    "slug": "tom-cole",
@@ -1522,6 +1540,15 @@
     0
    ],
    "eps": [
+    {
+     "id": "123364",
+     "t": "G-Strings",
+     "d": 1798380000,
+     "len": "2:59:55",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261227_090000gstringomecole.mp3",
+     "prog": "G-Strings",
+     "listen": true
+    },
     {
      "id": "123269",
      "t": "G-Strings",
@@ -1660,7 +1687,7 @@
      "listen": true
     }
    ],
-   "audio": 1
+   "audio": 2
   },
   {
    "slug": "violetta-diamond",
@@ -2630,6 +2657,15 @@
    ],
    "eps": [
     {
+     "id": "123366",
+     "t": "Open Sky",
+     "d": 1798398000,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261227_140000opensky.mp3",
+     "prog": "Open Sky",
+     "listen": true
+    },
+    {
      "id": "123271",
      "t": "Open Sky",
      "d": 1797793201,
@@ -2643,7 +2679,7 @@
      "t": "Open Sky",
      "d": 1797188401,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261213_140001opensky.mp3",
+     "mp3": null,
      "prog": "Open Sky",
      "listen": true
     },
