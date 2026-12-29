@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T21:24:01.225Z",
+ "generatedAt": "2026-12-29T18:35:53.913Z",
  "count": 31,
  "cats": [
   "Music",
@@ -312,7 +312,7 @@
      "t": "Unionism Drives Community",
      "d": 1793307600,
      "len": "1:00:06",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261029_170000unionismdrivescommunit.mp3",
+     "mp3": null,
      "prog": "Unionism Drives Community"
     },
     {
@@ -419,7 +419,7 @@
      "prog": "Unionism Drives Community"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "derrick-weston-brown",
@@ -678,7 +678,7 @@
      "t": "The Labor Heritage Power Hour",
      "d": 1793293200,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261029_130000dcpolitebarras.mp3",
+     "mp3": null,
      "prog": "The Labor Heritage Power Hour"
     },
     {
@@ -749,7 +749,7 @@
      "prog": "The Labor Heritage Power Hour"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "jim-byers",
@@ -1808,7 +1808,7 @@
      "t": "The Labor Heritage Power Hour",
      "d": 1793293200,
      "len": "1:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261029_130000dcpolitebarras.mp3",
+     "mp3": null,
      "prog": "The Labor Heritage Power Hour"
     },
     {
@@ -1907,7 +1907,7 @@
      "prog": "The Labor Heritage Power Hour"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "craig-hall",
@@ -1950,6 +1950,23 @@
    ],
    "eps": [
     {
+     "id": "123391",
+     "t": "Voices With Vision",
+     "d": 1798552800,
+     "len": "1:00:00",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261229_090000voiceswdiocoop.mp3",
+     "prog": "Voices With Vision"
+    },
+    {
+     "id": "123385",
+     "t": "Brother Ah’s Collectors: Next Generation in Sound",
+     "d": 1798506000,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261228_200000brotherahrsquocollectnextgeneratins.mp3",
+     "prog": "Brother Ah’s Collectors: Next Generation in Sound",
+     "listen": true
+    },
+    {
      "id": "123296",
      "t": "Voices With Vision",
      "d": 1797948000,
@@ -1979,7 +1996,7 @@
      "t": "Brother Ah’s Collectors: Next Generation in Sound",
      "d": 1797296400,
      "len": "2:00:05",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261214_200000brotherahrsquocollectnextgeneratins.mp3",
+     "mp3": null,
      "prog": "Brother Ah’s Collectors: Next Generation in Sound",
      "listen": true
     },
@@ -2263,7 +2280,7 @@
      "prog": "Voices With Vision"
     }
    ],
-   "audio": 10
+   "audio": 11
   },
   {
    "slug": "daman-harris",
@@ -2358,7 +2375,7 @@
      "t": "#UMustLearn",
      "d": 1793311200,
      "len": "1:00:06",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261029_180000umustlearn.mp3",
+     "mp3": null,
      "prog": "#UMustLearn"
     },
     {
@@ -2430,7 +2447,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "daryl-howard",
@@ -2531,7 +2548,7 @@
      "t": "#UMustLearn",
      "d": 1793311200,
      "len": "1:00:06",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261029_180000umustlearn.mp3",
+     "mp3": null,
      "prog": "#UMustLearn"
     },
     {
@@ -2611,7 +2628,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "willard-jenkins",
@@ -2837,6 +2854,15 @@
    ],
    "eps": [
     {
+     "id": "123381",
+     "t": "Jazz and Justice - African Deep Thought",
+     "d": 1798488000,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261228_150000jjdeepthought.mp3",
+     "prog": "Jazz and Justice - African Deep Thought",
+     "listen": true
+    },
+    {
      "id": "123286",
      "t": "Jazz and Justice - African Deep Thought",
      "d": 1797883200,
@@ -2850,7 +2876,7 @@
      "t": "Jazz and Justice - African Deep Thought",
      "d": 1797278400,
      "len": "1:55:21",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261214_150000jjdeepthought.mp3",
+     "mp3": null,
      "prog": "Jazz and Justice - African Deep Thought",
      "listen": true
     },
@@ -3549,6 +3575,15 @@
    ],
    "eps": [
     {
+     "id": "123389",
+     "t": "Morning Brew Yardbird Sweets Edition feat. Union City Radio",
+     "d": 1798538400,
+     "len": "3:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261229_050000amalttue.mp3",
+     "prog": "Morning Brew Yardbird Sweets Edition feat. Union City Radio",
+     "listen": true
+    },
+    {
      "id": "123294",
      "t": "Morning Brew Yardbird Sweets Edition feat. Union City Radio",
      "d": 1797933600,
@@ -3562,7 +3597,7 @@
      "t": "Morning Brew Yardbird Sweets Edition feat. Union City Radio",
      "d": 1797328801,
      "len": "3:00:02",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261215_050001amalttue.mp3",
+     "mp3": null,
      "prog": "Morning Brew Yardbird Sweets Edition feat. Union City Radio",
      "listen": true
     },
@@ -3724,6 +3759,14 @@
     2
    ],
    "eps": [
+    {
+     "id": "123393",
+     "t": "Community Watch & Comment - Tuesday",
+     "d": 1798560000,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261229_110000comcomb.mp3",
+     "prog": "Community Watch & Comment - Tuesday"
+    },
     {
      "id": "123298",
      "t": "Community Watch & Comment - Tuesday",
@@ -3918,7 +3961,7 @@
      "prog": "Community Watch & Comment - Tuesday"
     }
    ],
-   "audio": 8
+   "audio": 9
   },
   {
    "slug": "dj-lance-reynolds",
@@ -4196,7 +4239,7 @@
      "t": "#UMustLearn",
      "d": 1793311200,
      "len": "1:00:06",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261029_180000umustlearn.mp3",
+     "mp3": null,
      "prog": "#UMustLearn"
     },
     {
@@ -4259,7 +4302,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "candy-shannon",
@@ -4793,6 +4836,15 @@
    ],
    "eps": [
     {
+     "id": "123386",
+     "t": "Black Star Radio",
+     "d": 1798513200,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261228_220000blackstarradio.mp3",
+     "prog": "Black Star Radio",
+     "listen": true
+    },
+    {
      "id": "123291",
      "t": "Black Star Radio",
      "d": 1797908400,
@@ -4806,7 +4858,7 @@
      "t": "Black Star Radio",
      "d": 1797303600,
      "len": "2:00:06",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261214_220000blackstarradio.mp3",
+     "mp3": null,
      "prog": "Black Star Radio",
      "listen": true
     },
@@ -5024,7 +5076,7 @@
      "t": "#UMustLearn",
      "d": 1793311200,
      "len": "1:00:06",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261029_180000umustlearn.mp3",
+     "mp3": null,
      "prog": "#UMustLearn"
     },
     {
@@ -5087,7 +5139,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 8
+   "audio": 7
   },
   {
    "slug": "craig-williams",
