@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-29T18:35:53.913Z",
+ "generatedAt": "2026-12-30T23:13:39.905Z",
  "count": 31,
  "cats": [
   "Music",
@@ -453,6 +453,15 @@
    ],
    "eps": [
     {
+     "id": "123401",
+     "t": "Soul Conversations",
+     "d": 1798592400,
+     "len": "2:00:05",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261229_200000soulconv.mp3",
+     "prog": "Soul Conversations",
+     "listen": true
+    },
+    {
      "id": "123306",
      "t": "Soul Conversations",
      "d": 1797987600,
@@ -466,7 +475,7 @@
      "t": "Soul Conversations",
      "d": 1797382800,
      "len": "1:59:51",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261215_200000soulconv.mp3",
+     "mp3": null,
      "prog": "Soul Conversations",
      "listen": true
     },
