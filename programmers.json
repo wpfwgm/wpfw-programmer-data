@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-30T23:13:39.905Z",
+ "generatedAt": "2026-12-31T18:28:51.958Z",
  "count": 31,
  "cats": [
   "Music",
@@ -1343,6 +1343,14 @@
    ],
    "eps": [
     {
+     "id": "123416",
+     "t": "Konbit Lakay",
+     "d": 1798675200,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261230_190000konbitlsdayiti.mp3",
+     "prog": "Konbit Lakay"
+    },
+    {
      "id": "123321",
      "t": "Konbit Lakay",
      "d": 1798070401,
@@ -1511,7 +1519,7 @@
      "prog": "Konbit Lakay"
     }
    ],
-   "audio": 8
+   "audio": 9
   },
   {
    "slug": "tom-cole",
@@ -3038,6 +3046,15 @@
    ],
    "eps": [
     {
+     "id": "123419",
+     "t": "Jam Session - Life Music",
+     "d": 1798693200,
+     "len": "1:59:59",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261231_000000jamsesslifemusi.mp3",
+     "prog": "Jam Session - Life Music",
+     "listen": true
+    },
+    {
      "id": "123324",
      "t": "Jam Session - Life Music",
      "d": 1798088401,
@@ -3051,7 +3068,7 @@
      "t": "Jam Session - Life Music",
      "d": 1797483600,
      "len": "2:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261217_000000jamsesslifemusi.mp3",
+     "mp3": null,
      "prog": "Jam Session - Life Music",
      "listen": true
     },
@@ -4527,6 +4544,15 @@
    ],
    "eps": [
     {
+     "id": "123404",
+     "t": "Into The Dawn - Nate D. Skate",
+     "d": 1798614001,
+     "len": "3:00:05",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261230_020001ovjazzcc.mp3",
+     "prog": "Into The Dawn - Nate D. Skate",
+     "listen": true
+    },
+    {
      "id": "123309",
      "t": "Into The Dawn - Nate D. Skate",
      "d": 1798009200,
@@ -4540,7 +4566,7 @@
      "t": "Into The Dawn - Nate D. Skate",
      "d": 1797404400,
      "len": "3:00:06",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261216_020000ovjazzcc.mp3",
+     "mp3": null,
      "prog": "Into The Dawn - Nate D. Skate",
      "listen": true
     },
@@ -4697,6 +4723,15 @@
    ],
    "eps": [
     {
+     "id": "123413",
+     "t": "Jazz and Justice - Sophie's Parlor",
+     "d": 1798660800,
+     "len": "2:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261230_150000jjsophie.mp3",
+     "prog": "Jazz and Justice - Sophie's Parlor",
+     "listen": true
+    },
+    {
      "id": "123318",
      "t": "Jazz and Justice - Sophie's Parlor",
      "d": 1798056000,
@@ -4710,7 +4745,7 @@
      "t": "Jazz and Justice - Sophie's Parlor",
      "d": 1797451200,
      "len": "2:00:00",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261216_150000jjsophie.mp3",
+     "mp3": null,
      "prog": "Jazz and Justice - Sophie's Parlor",
      "listen": true
     },
@@ -5182,6 +5217,15 @@
    ],
    "eps": [
     {
+     "id": "123421",
+     "t": "Morning Brew Classic Jazz Edition feat. Union City Radio",
+     "d": 1798711200,
+     "len": "3:00:00",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261231_050000amalt.mp3",
+     "prog": "Morning Brew Classic Jazz Edition feat. Union City Radio",
+     "listen": true
+    },
+    {
      "id": "123326",
      "t": "Morning Brew Classic Jazz Edition feat. Union City Radio",
      "d": 1798106400,
@@ -5195,7 +5239,7 @@
      "t": "Morning Brew Classic Jazz Edition feat. Union City Radio",
      "d": 1797501600,
      "len": "3:00:02",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261217_050000amalt.mp3",
+     "mp3": null,
      "prog": "Morning Brew Classic Jazz Edition feat. Union City Radio",
      "listen": true
     },
@@ -5364,6 +5408,14 @@
     3
    ],
    "eps": [
+    {
+     "id": "123408",
+     "t": "Wake Up, Stay Woke",
+     "d": 1798642800,
+     "len": "1:00:06",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261230_100000wakeupstaywoke.mp3",
+     "prog": "Wake Up, Stay Woke"
+    },
     {
      "id": "123313",
      "t": "Wake Up, Stay Woke",
@@ -5541,7 +5593,7 @@
      "prog": "Wake Up, Stay Woke"
     }
    ],
-   "audio": 8
+   "audio": 9
   },
   {
    "slug": "dj-zeelion",
