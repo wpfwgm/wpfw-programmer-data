@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-31T18:28:51.958Z",
+ "generatedAt": "2027-01-01T18:45:31.292Z",
  "count": 31,
  "cats": [
   "Music",
@@ -252,6 +252,14 @@
    ],
    "eps": [
     {
+     "id": "123430",
+     "t": "Unionism Drives Community",
+     "d": 1798754400,
+     "len": "1:00:02",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261231_170000unionismdrivescommunit.mp3",
+     "prog": "Unionism Drives Community"
+    },
+    {
      "id": "123335",
      "t": "Unionism Drives Community",
      "d": 1798149600,
@@ -419,7 +427,7 @@
      "prog": "Unionism Drives Community"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "derrick-weston-brown",
@@ -627,6 +635,14 @@
    ],
    "eps": [
     {
+     "id": "123427",
+     "t": "The Labor Heritage Power Hour",
+     "d": 1798740000,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261231_130000dcpolitebarras.mp3",
+     "prog": "The Labor Heritage Power Hour"
+    },
+    {
      "id": "123332",
      "t": "The Labor Heritage Power Hour",
      "d": 1798135200,
@@ -758,7 +774,7 @@
      "prog": "The Labor Heritage Power Hour"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "jim-byers",
@@ -1765,6 +1781,14 @@
    ],
    "eps": [
     {
+     "id": "123427",
+     "t": "The Labor Heritage Power Hour",
+     "d": 1798740000,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261231_130000dcpolitebarras.mp3",
+     "prog": "The Labor Heritage Power Hour"
+    },
+    {
      "id": "123332",
      "t": "The Labor Heritage Power Hour",
      "d": 1798135200,
@@ -1924,7 +1948,7 @@
      "prog": "The Labor Heritage Power Hour"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "craig-hall",
@@ -2332,6 +2356,14 @@
    ],
    "eps": [
     {
+     "id": "123431",
+     "t": "#UMustLearn",
+     "d": 1798758000,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261231_180000umustlearn.mp3",
+     "prog": "#UMustLearn"
+    },
+    {
      "id": "123336",
      "t": "#UMustLearn",
      "d": 1798153200,
@@ -2464,7 +2496,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "daryl-howard",
@@ -2504,6 +2536,14 @@
     4
    ],
    "eps": [
+    {
+     "id": "123431",
+     "t": "#UMustLearn",
+     "d": 1798758000,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261231_180000umustlearn.mp3",
+     "prog": "#UMustLearn"
+    },
     {
      "id": "123336",
      "t": "#UMustLearn",
@@ -2645,7 +2685,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "willard-jenkins",
@@ -3421,6 +3461,15 @@
    ],
    "eps": [
     {
+     "id": "123426",
+     "t": "Don't Forget The Blues-Scooter Magruder",
+     "d": 1798736400,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261231_120000dontforgebluesthurs.mp3",
+     "prog": "Don't Forget The Blues-Scooter Magruder",
+     "listen": true
+    },
+    {
      "id": "123331",
      "t": "Don't Forget The Blues-Scooter Magruder",
      "d": 1798131600,
@@ -3434,7 +3483,7 @@
      "t": "Don't Forget The Blues-Scooter Magruder",
      "d": 1797526801,
      "len": "1:00:02",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261217_120001dontforgebluesthurs.mp3",
+     "mp3": null,
      "prog": "Don't Forget The Blues-Scooter Magruder",
      "listen": true
     },
@@ -4205,6 +4254,14 @@
    ],
    "eps": [
     {
+     "id": "123431",
+     "t": "#UMustLearn",
+     "d": 1798758000,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261231_180000umustlearn.mp3",
+     "prog": "#UMustLearn"
+    },
+    {
      "id": "123336",
      "t": "#UMustLearn",
      "d": 1798153200,
@@ -4328,7 +4385,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "candy-shannon",
@@ -4341,12 +4398,6 @@
     "Candy Shannon is a veteran media professional and educator who has been a prominent voice in D.C. radio for over four decades. A native of Detroit, she began her local career in 1980 when she was recruited as the first full-time female personality at 93.9 WKYS-FM. She officially joined the WPFW family in 1998 at the invitation of then-Program Director Lou Hankins.",
     "Throughout her distinguished career in the nation's capital, Candy has worn many hats, including narrating books for the Library of Congress, hosting a late-night video show on WUSA-Channel 9, and working in news at Voice of America and satellite radio with WorldSpace. She also served as the Host and Program Director for WDCU (Jazz 90) during its final five years of operation. Beyond her work in the booth, she is a retired educator who served as an adjunct professor and director at Howard University's Cathy Hughes School of Communications.",
     "Today, Candy produces and hosts The Friday Morning Brew, where she celebrates the rich history and contemporary sounds of Jazz. She views the music as more than just entertainment; it is the essential soundtrack of Black life, rooted in African heritage and born out of a legacy of survival and creativity. Through her program, she aims to lift the spirits of her listeners and provide a platform that honors the stories of the musicians who keep this vital art form alive."
-   ],
-   "progInfo": [
-    {
-     "name": "Morning Brew Jazz Edition feat. Union City Radio",
-     "desc": "Friday morning jazz on WPFW, with Candy Shannon drawing from decades of recordings to open the weekend with intention and depth."
-    }
    ],
    "photo": "https://images.squarespace-cdn.com/content/v1/62e6d591fbd0f929e5e278f6/1787418150726-2AU0O1LR3JGK14HELP08/candy%252Bshannon.jpg",
    "page": "https://www.wpfwdc.org/programmer/candy-shannon",
@@ -4369,8 +4420,8 @@
      "t": "Morning Brew Jazz Edition feat. Union City Radio",
      "d": 1797588000,
      "len": "3:00:03",
-     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261218_050000amaltfri.mp3",
-     "prog": "Morning Brew Jazz Edition feat. Union City Radio",
+     "mp3": null,
+     "prog": "",
      "listen": true
     },
     {
@@ -4379,7 +4430,7 @@
      "d": 1796983200,
      "len": "3:00:03",
      "mp3": null,
-     "prog": "Morning Brew Jazz Edition feat. Union City Radio",
+     "prog": "",
      "listen": true
     },
     {
@@ -4388,7 +4439,7 @@
      "d": 1796378400,
      "len": "3:00:03",
      "mp3": null,
-     "prog": "Morning Brew Jazz Edition feat. Union City Radio",
+     "prog": "",
      "listen": true
     },
     {
@@ -4397,7 +4448,7 @@
      "d": 1795773600,
      "len": "3:00:06",
      "mp3": null,
-     "prog": "Morning Brew Jazz Edition feat. Union City Radio",
+     "prog": "",
      "listen": true
     },
     {
@@ -4406,7 +4457,7 @@
      "d": 1795168800,
      "len": "3:00:03",
      "mp3": null,
-     "prog": "Morning Brew Jazz Edition feat. Union City Radio",
+     "prog": "",
      "listen": true
     },
     {
@@ -4415,7 +4466,7 @@
      "d": 1794564000,
      "len": "3:00:03",
      "mp3": null,
-     "prog": "Morning Brew Jazz Edition feat. Union City Radio",
+     "prog": "",
      "listen": true
     },
     {
@@ -4424,7 +4475,7 @@
      "d": 1793959201,
      "len": "3:00:02",
      "mp3": null,
-     "prog": "Morning Brew Jazz Edition feat. Union City Radio",
+     "prog": "",
      "listen": true
     },
     {
@@ -4433,7 +4484,7 @@
      "d": 1793350800,
      "len": "3:00:06",
      "mp3": null,
-     "prog": "Morning Brew Jazz Edition feat. Union City Radio",
+     "prog": "",
      "listen": true
     },
     {
@@ -4442,7 +4493,7 @@
      "d": 1792746000,
      "len": "2:59:19",
      "mp3": null,
-     "prog": "Morning Brew Jazz Edition feat. Union City Radio",
+     "prog": "",
      "listen": true
     },
     {
@@ -4451,7 +4502,7 @@
      "d": 1792141200,
      "len": "2:59:12",
      "mp3": null,
-     "prog": "Morning Brew Jazz Edition feat. Union City Radio",
+     "prog": "",
      "listen": true
     },
     {
@@ -4460,7 +4511,7 @@
      "d": 1791536400,
      "len": "3:00:03",
      "mp3": null,
-     "prog": "Morning Brew Jazz Edition feat. Union City Radio",
+     "prog": "",
      "listen": true
     },
     {
@@ -4469,7 +4520,7 @@
      "d": 1790931600,
      "len": "3:00:03",
      "mp3": null,
-     "prog": "Morning Brew Jazz Edition feat. Union City Radio",
+     "prog": "",
      "listen": true
     },
     {
@@ -4478,7 +4529,7 @@
      "d": 1790326800,
      "len": "2:59:52",
      "mp3": null,
-     "prog": "Morning Brew Jazz Edition feat. Union City Radio",
+     "prog": "",
      "listen": true
     },
     {
@@ -4497,7 +4548,7 @@
      "d": 1789722000,
      "len": "3:00:03",
      "mp3": null,
-     "prog": "Morning Brew Jazz Edition feat. Union City Radio",
+     "prog": "",
      "listen": true
     },
     {
@@ -4507,11 +4558,11 @@
      "d": 1789117200,
      "len": "3:00:06",
      "mp3": null,
-     "prog": "Morning Brew Jazz Edition feat. Union City Radio",
+     "prog": "",
      "listen": true
     }
    ],
-   "audio": 1
+   "audio": 0
   },
   {
    "slug": "dj-nate-d-skate",
@@ -5060,6 +5111,14 @@
    ],
    "eps": [
     {
+     "id": "123431",
+     "t": "#UMustLearn",
+     "d": 1798758000,
+     "len": "1:00:03",
+     "mp3": "https://archive.wpfwfm.org/mp3/wpfw_261231_180000umustlearn.mp3",
+     "prog": "#UMustLearn"
+    },
+    {
      "id": "123336",
      "t": "#UMustLearn",
      "d": 1798153200,
@@ -5183,7 +5242,7 @@
      "prog": "#UMustLearn"
     }
    ],
-   "audio": 7
+   "audio": 8
   },
   {
    "slug": "craig-williams",
